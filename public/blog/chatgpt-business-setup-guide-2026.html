@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>How to Set Up ChatGPT Business for Your Team: Step-by-Step Guide (2026)</title>
-    <meta name="description" content="Complete step-by-step guide to setting up ChatGPT Business for your team. Learn admin controls, workspace setup, custom GPTs, and prompt libraries.">
+    <meta name="description" content="Complete step-by-step guide to setting up ChatGPT Business for your team. Learn admin controls, workspace setup, plugins, and prompt libraries.">
     <meta name="keywords" content="ChatGPT Business setup, how to set up ChatGPT Business, ChatGPT Business guide, team collaboration, admin controls">
     <meta name="author" content="Sayfe.ai">
     <meta name="published_time" content="2026-03-18">
@@ -13,7 +13,7 @@
     <!-- Open Graph -->
     <meta property="og:type" content="article">
     <meta property="og:title" content="How to Set Up ChatGPT Business for Your Team: Step-by-Step Guide (2026)">
-    <meta property="og:description" content="Complete step-by-step guide to setting up ChatGPT Business for your team. Learn admin controls, workspace setup, custom GPTs, and prompt libraries.">
+    <meta property="og:description" content="Complete step-by-step guide to setting up ChatGPT Business for your team. Learn admin controls, workspace setup, plugins, and prompt libraries.">
     <meta property="og:url" content="https://sayfeai.com/blog/chatgpt-business-setup-guide-2026">
     <meta property="og:site_name" content="Sayfe.ai">
 
@@ -31,10 +31,10 @@
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "How to Set Up ChatGPT Business for Your Team: Step-by-Step Guide (2026)",
-        "description": "Complete step-by-step guide to setting up ChatGPT Business for your team. Learn admin controls, workspace setup, custom GPTs, and prompt libraries.",
+        "description": "Complete step-by-step guide to setting up ChatGPT Business for your team. Learn admin controls, workspace setup, plugins, and prompt libraries.",
         "url": "https://sayfeai.com/blog/chatgpt-business-setup-guide-2026",
         "datePublished": "2026-03-18",
-        "dateModified": "2026-03-18",
+        "dateModified": "2026-12-10",
         "author": {
             "@type": "Organization",
             "name": "Sayfe.ai",
@@ -45,7 +45,7 @@
             "name": "Sayfe.ai",
             "url": "https://sayfeai.com"
         },
-        "articleBody": "Step-by-step guide to setting up ChatGPT Business for your team including plan selection, admin account creation, team member invitations, admin controls configuration, shared workspace setup, custom GPT creation, prompt library building, and usage guidelines.",
+        "articleBody": "Step-by-step guide to setting up ChatGPT Business for your team including plan selection, admin account creation, team member invitations, admin controls configuration, shared workspace setup, plugin creation, prompt library building, and usage guidelines.",
         "timeToRead": "PT10M"
     }
     </script>
@@ -82,10 +82,10 @@
             },
             {
                 "@type": "Question",
-                "name": "Can I create custom GPTs for my team in ChatGPT Business?",
+                "name": "Can I still create custom GPTs for my team in ChatGPT Business?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Yes. ChatGPT Business allows you to create custom GPTs tailored to your team's specific workflows. You can build GPTs for customer service, content creation, code development, or any other use case. Custom GPTs can be shared with your entire team."
+                    "text": "Not after December 11, 2026. OpenAI's Custom GPT retirement FAQ lists that date as the day custom GPTs stop running, and plugins replace them. Existing published GPTs can be migrated to a plugin by their creator or a workspace admin; custom actions do not transfer. New team workflows should be built as plugins, which start private and must be shared with your team."
                 }
             },
             {
@@ -534,7 +534,7 @@
                 <li><a href="#step3">Invite Team Members</a></li>
                 <li><a href="#step4">Configure Admin Controls</a></li>
                 <li><a href="#step5">Set Up Shared Workspaces</a></li>
-                <li><a href="#step6">Create Custom GPTs</a></li>
+                <li><a href="#step6">Build Your First Plugin</a></li>
                 <li><a href="#step7">Build Prompt Library</a></li>
                 <li><a href="#step8">Set Usage Guidelines</a></li>
                 <li><a href="#faq">FAQ</a></li>
@@ -545,7 +545,11 @@
         <article class="post-content">
             <p>ChatGPT Business is designed for teams that want enterprise-grade AI collaboration without the enterprise complexity. Whether you're setting up your first AI tool or migrating from another platform, this guide walks you through every step to get your team productive in under an hour.</p>
 
-            <p>By the end, you'll have admin controls configured, team members invited, custom GPTs created, and a prompt library ready to go. Let's begin.</p>
+            <p>By the end, you'll have admin controls configured, team members invited, your first plugin built, and a prompt library ready to go. Let's begin.</p>
+
+            <div class="step-card" style="border-left:4px solid var(--accent, #2d8cf0);">
+                <p><strong>Updated (2026-12-10):</strong> Custom GPTs stop running on December 11, 2026, according to <a href="https://help.openai.com/en/articles/20001519" target="_blank" rel="noopener">OpenAI's Custom GPT retirement FAQ</a>, and plugins replace them. Step 6 now covers plugins instead. We also corrected the seat limit (OpenAI's <a href="https://chatgpt.com/pricing/" target="_blank" rel="noopener">pricing page</a> now says each Business workspace supports 1–200 seats) and removed an outdated line saying Sayfe.ai customers pay the direct price: through a partner link, OpenAI's partner promotion now makes ChatGPT Business cheaper than buying direct.</p>
+            </div>
 
             <h2 id="step1">Step 1: Choose Your Plan</h2>
 
@@ -602,7 +606,7 @@
                     <li>Team members receive email invites and click to accept</li>
                     <li>They create accounts (or log in if they're existing ChatGPT users)</li>
                 </ol>
-                <p>You can invite up to <strong>149 team members.</strong> Admins can invite others, modify roles, and remove members. Members can use ChatGPT, create conversations, and access shared custom GPTs.</p>
+                <p>OpenAI's pricing page says each Business workspace supports <strong>1–200 seats</strong>. Admins can invite others, modify roles, and remove members. Members can use ChatGPT, create conversations, and use plugins shared with them.</p>
                 <p><strong>Tip:</strong> Invite users in batches. You'll see usage immediately in the admin dashboard once they activate.</p>
             </div>
 
@@ -646,7 +650,7 @@
 
             <div class="step-card">
                 <div><span class="step-number">5</span><h3>Organize Your Team</h3></div>
-                <p>Shared workspaces let teams collaborate on conversations, custom GPTs, and resources.</p>
+                <p>Shared workspaces let teams collaborate on conversations, plugins, and resources.</p>
                 <ol>
                     <li>Go to "Workspaces" in the admin panel</li>
                     <li>Click "Create Workspace"</li>
@@ -655,31 +659,26 @@
                     <li>Set permissions (who can create, edit, share resources)</li>
                     <li>Save and publish</li>
                 </ol>
-                <p>Each workspace acts like a shared folder. Team members in a workspace can see shared conversations, custom GPTs, and files. Conversations within the workspace are visible to all members—ideal for brainstorming, training, and knowledge sharing.</p>
+                <p>Each workspace acts like a shared folder. Team members in a workspace can see shared conversations, shared plugins, and files. Conversations within the workspace are visible to all members—ideal for brainstorming, training, and knowledge sharing.</p>
                 <p><strong>Example:</strong> "Customer Success" workspace contains conversations about common customer issues, shared GPTs for support automation, and a library of helpful prompts.</p>
             </div>
 
-            <h2 id="step6">Step 6: Create Your First Custom GPT</h2>
+            <h2 id="step6">Step 6: Build Your First Plugin (Custom GPTs Retire December 11)</h2>
 
             <div class="step-card">
-                <div><span class="step-number">6</span><h3>Tailor GPT to Your Business</h3></div>
-                <p>Custom GPTs let you fine-tune ChatGPT for specific workflows without coding.</p>
-                <ol>
-                    <li>In ChatGPT, go to "Explore" → "Create a GPT"</li>
-                    <li>Give it a name and description (e.g., "Customer Support Assistant")</li>
-                    <li>Write system instructions describing its behavior and tone</li>
-                    <li><strong>Example instructions:</strong> "You're a friendly customer support specialist. Answer questions about our product features. Always suggest escalation if the customer is frustrated."</li>
-                    <li>Upload documents, FAQs, or knowledge bases for context</li>
-                    <li>Test it in the conversation panel</li>
-                    <li>Click "Create" to save</li>
-                    <li>Share with your team via workspace or direct link</li>
-                </ol>
-                <p><strong>Popular custom GPT use cases:</strong></p>
+                <div><span class="step-number">6</span><h3>Turn a Repeat Workflow Into a Plugin</h3></div>
+                <p>Custom GPTs stop running on December 11, 2026, per OpenAI's retirement FAQ. Their replacement is <strong>plugins</strong>: a GPT's instructions become a <em>skill</em>, and connected apps come along as <em>apps</em>.</p>
                 <ul>
-                    <li>Customer support automation</li>
+                    <li><strong>Already have custom GPTs?</strong> The GPT's creator or a workspace admin can use the migration option on a published GPT to turn it into a plugin. Custom actions (API calls) do not transfer, and the GPT's selected model doesn't carry over, so re-test with real prompts.</li>
+                    <li><strong>Starting fresh?</strong> Build the workflow as a plugin, not a GPT. Write clear instructions, attach the reference files it needs, and test it before rollout.</li>
+                    <li><strong>Share it.</strong> A plugin starts private, so share it with the people who need it.</li>
+                </ul>
+                <p>Our <a href="/blog/custom-gpts-retire-december-11-chatgpt-business-plugins-2026">custom GPT migration guide</a> walks through what transfers, what breaks, and a 30-minute triage plan.</p>
+                <p><strong>Good first plugins for a small team:</strong></p>
+                <ul>
+                    <li>Customer support reply drafts</li>
                     <li>Content creation templates</li>
-                    <li>Code review and debugging assistants</li>
-                    <li>Sales pitch generators</li>
+                    <li>Sales proposal and pitch drafts</li>
                     <li>Internal HR or policy guides</li>
                 </ul>
             </div>
@@ -727,11 +726,11 @@
             <p>Setting up ChatGPT Business on your own works fine—but most teams benefit from expert guidance. Here's what you get with <strong>Sayfe.ai:</strong></p>
 
             <ul>
-                <li><strong>Same $25/user/month (monthly) or $20/user/month (annual) price</strong> as direct ChatGPT Business signup</li>
+                <li><strong>Cheaper through us: 20% off up to 5 seats for 48 months — partner-only offer.</strong> OpenAI's partner promotion applies only through a partner referral link, not when you buy direct. See <a href="/blog/chatgpt-business-20-percent-off-partner-promotion-2026">the seat-by-seat math</a>.</li>
                 <li><strong>Free setup and onboarding:</strong> We handle admin configuration, SSO integration, and team invitations</li>
                 <li><strong>Industry-specific prompt libraries:</strong> Ready-to-use templates for healthcare, legal, finance, manufacturing, and more</li>
                 <li><strong>Dedicated AI advisor:</strong> 1:1 consulting to align ChatGPT with your business workflows</li>
-                <li><strong>Training for your team:</strong> Live workshops on best practices, custom GPT creation, and advanced features</li>
+                <li><strong>Training for your team:</strong> Live workshops on best practices, building plugins, and advanced features</li>
                 <li><strong>Ongoing support:</strong> Questions about new features, usage optimization, cost management</li>
                 <li><strong>No long-term commitment:</strong> Month-to-month, pause anytime</li>
             </ul>
@@ -775,10 +774,10 @@
 
                 <div class="faq-item">
                     <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
-                        Can I create custom GPTs for my team in ChatGPT Business?
+                        Can I still create custom GPTs for my team in ChatGPT Business?
                     </div>
                     <div class="faq-answer">
-                        Yes. ChatGPT Business allows you to create custom GPTs tailored to your team's specific workflows without coding. You can build GPTs for customer service, content creation, code development, data analysis, or any other use case. Custom GPTs can be shared with your entire team through workspaces or direct links, and you can upload documents or knowledge bases to give them context.
+                        Not after December 11, 2026. OpenAI's Custom GPT retirement FAQ lists that date as the day custom GPTs stop running, and plugins replace them. Existing published GPTs can be migrated to a plugin by their creator or a workspace admin; custom actions do not transfer. Build new team workflows as plugins, and share them, because a plugin starts private. Our <a href="/blog/custom-gpts-retire-december-11-chatgpt-business-plugins-2026">migration guide</a> has the details.
                     </div>
                 </div>
 
@@ -793,7 +792,7 @@
             </section>
 
             <p style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border); font-size: 0.9rem; color: #666;">
-                Last updated: March 18, 2026. ChatGPT Business features and pricing may change. For the latest information, visit openai.com/business.
+                Last updated: December 10, 2026. ChatGPT Business features and pricing may change. For the latest information, visit openai.com/business.
             </p>
         </article>
     </div>
@@ -835,7 +834,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>Sayfe.ai is an authorized OpenAI SMB Channel Partner. ChatGPT Business pricing: $25/user/month (monthly) or $20/user/month (annual). Learn more at openai.com/business.</p>
+            <p>Sayfe.ai is an Authorized OpenAI Service Partner. ChatGPT Business list pricing: $25/user/month (monthly) or $20/user/month (annual). Learn more at openai.com/business.</p>
             <p style="margin-top: 1rem;">&copy; 2026 Sayfe.ai. All rights reserved.</p>
         </div>
     </footer>
