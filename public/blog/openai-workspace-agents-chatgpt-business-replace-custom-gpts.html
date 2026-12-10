@@ -477,7 +477,11 @@
     <div class="reading-time">11 min read</div>
 
     <div class="article-content">
-      <p>On April 22, 2026, OpenAI quietly dropped the biggest change to ChatGPT Business since the plan launched. They called it <strong>Workspace Agents</strong>. What they didn't lead with is the other half of the announcement: Custom GPTs — the feature thousands of small businesses spent the last two years building on top of — are being <strong>deprecated for all Business, Enterprise, Edu, and Teachers customers</strong>. OpenAI says you'll be required to migrate your GPTs to the new Workspace Agents format on a date they haven't named yet.</p>
+      <div class="highlight-box">
+        <strong>Updated (2026-12-10):</strong> OpenAI has now set the date and the path. Its <a href="https://help.openai.com/en/articles/20001519" target="_blank" rel="noopener">Custom GPT retirement and migration FAQ</a> lists <strong>December 11, 2026</strong> as the scheduled retirement date ("Custom GPTs stop running"), and the built-in migration turns each GPT into a <strong>plugin</strong>, not a Workspace Agent. Custom actions do not transfer. We corrected the statements below that said the date was not yet announced. For the step-by-step, read <a href="/blog/custom-gpts-retire-december-11-chatgpt-business-plugins-2026">Custom GPTs Stop Running December 11: What ChatGPT Business Teams Should Do Today</a>.
+      </div>
+
+      <p>On April 22, 2026, OpenAI quietly dropped the biggest change to ChatGPT Business since the plan launched. They called it <strong>Workspace Agents</strong>. What they didn't lead with is the other half of the announcement: Custom GPTs — the feature thousands of small businesses spent the last two years building on top of — are being <strong>deprecated for all Business, Enterprise, Edu, and Teachers customers</strong>. OpenAI has since set the date: custom GPTs are scheduled to stop running on December 11, 2026, and the official migration path is plugins (see the update above).</p>
 
       <p>For 13 days the new agents were free to use. On <strong>May 6, 2026</strong> that runway ended and they switched to credit-based pricing. If your team has been ignoring the OpenAI release notes, the meter is already running.</p>
 
@@ -537,7 +541,7 @@
             </tr>
             <tr>
               <td class="feature-label">Available on Business</td>
-              <td>Legacy — being deprecated</td>
+              <td>Retiring December 11, 2026</td>
               <td><span class="checkmark">✓</span> Research preview</td>
             </tr>
             <tr>
@@ -547,7 +551,7 @@
             </tr>
             <tr>
               <td class="feature-label">Future of legacy version</td>
-              <td>Will require migration on a date TBD</td>
+              <td>Stop running December 11, 2026; migrate to plugins</td>
               <td>The supported path going forward</td>
             </tr>
           </tbody>
@@ -604,7 +608,7 @@
 
       <h2>Your 5-Step Migration Plan (Run This Week)</h2>
 
-      <p>OpenAI has not yet announced the firm deprecation date for Custom GPTs on Business plans, but they've already said it's coming, and the workspace agents documentation is now treated as the canonical path. Waiting is the wrong strategy. The correct strategy is to migrate your two or three most-used Custom GPTs in the next 7–10 days, while the rest of your team is still using them daily, so you can validate the replacement before the cutover is forced.</p>
+      <p>OpenAI has set December 11, 2026 as the retirement date for custom GPTs, and its built-in migration converts each published GPT into a plugin. Use that migration for the GPTs you simply want to keep. The steps below are for the few workflows worth rebuilding as Workspace Agents, because they need to run on their own or act across several apps.</p>
 
       <p><strong>Step 1: Audit what you actually use.</strong> Pull a list of all Custom GPTs in your workspace from the admin console. Most teams have 20–60. Most of the value lives in 2–5. Rank by last-30-day usage and ignore the long tail.</p>
 
@@ -638,7 +642,7 @@
 
       <p><strong>Credit pricing is opaque on day one.</strong> Until OpenAI publishes a public per-credit retail price for Business, you're flying somewhat blind on cost forecasting. Track actual usage closely in your first 30 days.</p>
 
-      <p><strong>The migration cliff is real.</strong> Custom GPT deprecation is coming and the date is not yet public. If you haven't migrated by the time OpenAI sets the date, you're going to be doing it under pressure.</p>
+      <p><strong>The migration cliff is real.</strong> Custom GPTs are scheduled to stop running on December 11, 2026. Migrate the ones you rely on to plugins before then, and rebuild any custom actions separately, because they do not transfer.</p>
 
       <h2>The Honest Bottom Line for SMBs</h2>
 
@@ -655,7 +659,7 @@
             <span class="faq-toggle">▼</span>
           </div>
           <div class="faq-answer">
-            <p>OpenAI announced on April 22, 2026 that Custom GPTs for Business, Enterprise, Edu, and Teachers plans will be retired and that customers will be required to migrate to Workspace Agents — but the firm cutover date has not been announced. Our recommendation is to migrate your two or three highest-volume Custom GPTs in the next 10 days while there's no time pressure, then plan a phased migration of the rest before OpenAI sets a date.</p>
+            <p>OpenAI's Custom GPT retirement and migration FAQ now lists December 11, 2026 as the scheduled retirement date, when custom GPTs stop running. OpenAI says the transition affects all ChatGPT plans, with plan-specific exceptions possible. The built-in migration path is plugins, not Workspace Agents: a published GPT's creator or a workspace admin can migrate it, its instructions become a skill, and custom actions do not transfer.</p>
           </div>
         </div>
 
@@ -665,7 +669,7 @@
             <span class="faq-toggle">▼</span>
           </div>
           <div class="faq-answer">
-            <p>No. Workspace Agents are available only on ChatGPT Business, Enterprise, Edu, and Teachers plans. Plus, Pro, and Free users continue to have Custom GPTs but do not have access to Workspace Agents at all. This is by design — Workspace Agents are positioned as a team capability with shared workflows and admin controls, not a single-user feature.</p>
+            <p>No. Workspace Agents are available only on ChatGPT Business, Enterprise, Edu, and Teachers plans. Plus, Pro, and Free users do not have access to Workspace Agents at all (and custom GPTs on every plan are scheduled to stop running on December 11, 2026). This is by design — Workspace Agents are positioned as a team capability with shared workflows and admin controls, not a single-user feature.</p>
           </div>
         </div>
 
@@ -723,7 +727,7 @@
       <!-- CTA Section -->
       <div class="cta-section">
         <h3>Migrate to Workspace Agents Without the Guesswork</h3>
-        <p>Sayfe.ai is an authorized OpenAI SMB Channel Partner. We'll audit your existing Custom GPTs, rebuild the top 3 as Workspace Agents, wire the connectors to your real stack, and set spend caps before you go live — typically inside a single business week.</p>
+        <p>Sayfe.ai is an Authorized OpenAI Service Partner. We'll audit your existing Custom GPTs, rebuild the top 3 as Workspace Agents, wire the connectors to your real stack, and set spend caps before you go live — typically inside a single business week.</p>
         <a href="/get-started" class="cta-button">Get Started Today</a>
       </div>
 
@@ -737,7 +741,7 @@
       </ul>
 
       <p style="margin-top: 3rem; text-align: center; font-size: 0.9rem; color: var(--text-gray);">
-        <strong>About Sayfe.ai:</strong> Sayfe.ai is an authorized OpenAI SMB Channel Partner. We help small and medium-sized businesses implement and optimize ChatGPT Business, ChatGPT Enterprise, and the OpenAI API. We're here to make enterprise AI accessible to teams of any size.
+        <strong>About Sayfe.ai:</strong> Sayfe.ai is an Authorized OpenAI Service Partner. We help small and medium-sized businesses implement and optimize ChatGPT Business, ChatGPT Enterprise, and the OpenAI API. We're here to make enterprise AI accessible to teams of any size.
       </p>
     </div>
   </article>
@@ -754,7 +758,7 @@
         <a href="/terms">Terms of Service</a>
         <a href="/contact">Contact</a>
       </div>
-      <p style="margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.8;">Sayfe.ai is an authorized OpenAI SMB Channel Partner.</p>
+      <p style="margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.8;">Sayfe.ai is an Authorized OpenAI Service Partner.</p>
     </div>
   </footer>
 
@@ -767,7 +771,7 @@
     "description": "OpenAI's Workspace Agents are replacing Custom GPTs for ChatGPT Business, Enterprise, Edu, and Teachers plans. Free preview ended May 6, 2026. Here's what credit-based pricing actually costs, why Slack and Salesforce integration changes the game, and the 5-step migration plan your team can run this week.",
     "image": "https://sayfeai.com/og-image-blog.png",
     "datePublished": "2026-05-19T00:00:00Z",
-    "dateModified": "2026-05-19T00:00:00Z",
+    "dateModified": "2026-12-10T00:00:00Z",
     "author": {
       "@type": "Organization",
       "name": "Sayfe.ai",
@@ -799,7 +803,7 @@
         "name": "When will OpenAI officially deprecate Custom GPTs for ChatGPT Business?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "OpenAI announced on April 22, 2026 that Custom GPTs for Business, Enterprise, Edu, and Teachers plans will be retired and that customers will be required to migrate to Workspace Agents. The firm cutover date has not been announced. Our recommendation is to migrate the highest-volume Custom GPTs in the next 10 days while there's no time pressure, then plan a phased migration of the rest before OpenAI sets a date."
+          "text": "OpenAI's Custom GPT retirement and migration FAQ now lists December 11, 2026 as the scheduled retirement date, when custom GPTs stop running. OpenAI says the transition affects all ChatGPT plans, with plan-specific exceptions possible. The built-in migration path is plugins, not Workspace Agents: a published GPT's creator or a workspace admin can migrate it, its instructions become a skill, and custom actions do not transfer."
         }
       },
       {
@@ -807,7 +811,7 @@
         "name": "Are Workspace Agents available on ChatGPT Plus or Pro?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. Workspace Agents are available only on ChatGPT Business, Enterprise, Edu, and Teachers plans. Plus, Pro, and Free users continue to have Custom GPTs but do not have access to Workspace Agents. This is by design — Workspace Agents are positioned as a team capability with shared workflows and admin controls, not a single-user feature."
+          "text": "No. Workspace Agents are available only on ChatGPT Business, Enterprise, Edu, and Teachers plans. Plus, Pro, and Free users do not have access to Workspace Agents (and custom GPTs on every plan are scheduled to stop running on December 11, 2026). This is by design — Workspace Agents are positioned as a team capability with shared workflows and admin controls, not a single-user feature."
         }
       },
       {

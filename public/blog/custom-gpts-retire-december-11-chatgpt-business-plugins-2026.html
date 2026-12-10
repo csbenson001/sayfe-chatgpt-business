@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom GPTs Stop Running December 11: What ChatGPT Business Teams Should Do Today</title>
+  <meta name="description" content="OpenAI retires custom GPTs on December 11, 2026 and replaces them with plugins. What transfers, what breaks (custom actions), a 30-minute triage plan for small teams, and the 2–5 seat pricing math.">
+  <meta name="keywords" content="custom gpts retiring, custom gpt retirement december 11, migrate custom gpt to plugin, chatgpt plugins business, chatgpt business custom gpts, what happens to custom gpts">
+  <meta name="author" content="Sayfe.ai">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sayfeai.com/blog/custom-gpts-retire-december-11-chatgpt-business-plugins-2026">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Custom GPTs Stop Running December 11: What ChatGPT Business Teams Should Do Today">
+  <meta property="og:description" content="OpenAI retires custom GPTs on December 11, 2026 and replaces them with plugins. What transfers, what breaks (custom actions), a 30-minute triage plan for small teams, and the 2–5 seat pricing math.">
+  <meta property="og:url" content="https://sayfeai.com/blog/custom-gpts-retire-december-11-chatgpt-business-plugins-2026">
+  <meta property="og:image" content="https://sayfeai.com/og-image-blog.png">
+  <meta property="og:site_name" content="Sayfe.ai">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Custom GPTs Stop Running December 11: What ChatGPT Business Teams Should Do Today">
+  <meta name="twitter:description" content="OpenAI retires custom GPTs on December 11, 2026 and replaces them with plugins. What transfers, what breaks (custom actions), a 30-minute triage plan for small teams, and the 2–5 seat pricing math.">
+  <meta name="twitter:image" content="https://sayfeai.com/og-image-blog.png">
+  <meta property="article:published_time" content="2026-12-10T00:00:00Z">
+  <meta property="article:author" content="Sayfe.ai">
+  <meta property="article:section" content="News &amp; Trends">
+  <meta property="article:tag" content="ChatGPT Business">
+  <meta property="article:tag" content="Custom GPTs">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --yale-blue: #0f3460;
+      --yale-deep: #0a2240;
+      --yale-mid: #1a4a7a;
+      --yale-light: #e8eef6;
+      --accent: #2d8cf0;
+      --text-dark: #1a1a1a;
+      --text-gray: #666;
+      --border: #ddd;
+      --success: #10b981;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: 'Figtree', sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      background-color: var(--white);
+    }
+
+    /* Navigation */
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--yale-blue);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-dark);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--yale-blue);
+      color: var(--white);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .nav-cta:hover {
+      background: var(--yale-mid);
+    }
+
+    /* Article Header */
+    .article-header {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .article-header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+      opacity: 0.95;
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Article Content */
+    .article-container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 1.8rem;
+      color: var(--yale-blue);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content h3 {
+      font-size: 1.3rem;
+      color: var(--yale-mid);
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .article-content p {
+      margin-bottom: 1rem;
+      color: var(--text-dark);
+      line-height: 1.8;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      margin: 1rem 0 1rem 2rem;
+      line-height: 1.8;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .article-content strong {
+      color: var(--yale-blue);
+      font-weight: 600;
+    }
+
+    .article-content a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .article-content a:hover {
+      text-decoration: underline;
+    }
+
+    /* Comparison Table */
+    .comparison-table-wrapper {
+      margin: 2rem 0;
+      overflow-x: auto;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .comparison-table thead {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+    }
+
+    .comparison-table th {
+      padding: 1.25rem;
+      text-align: left;
+      font-weight: 600;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .comparison-table th:last-child {
+      border-right: none;
+    }
+
+    .comparison-table td {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+    }
+
+    .comparison-table td:last-child {
+      border-right: none;
+    }
+
+    .comparison-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .comparison-table tbody tr:nth-child(odd) {
+      background-color: var(--yale-light);
+    }
+
+    .feature-label {
+      font-weight: 600;
+      color: var(--yale-blue);
+      width: 200px;
+    }
+
+    .checkmark {
+      color: var(--success);
+      font-weight: bold;
+      font-size: 1.25rem;
+    }
+
+    .xmark {
+      color: #ef4444;
+      font-weight: bold;
+      font-size: 1.25rem;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--yale-light);
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 4px;
+    }
+
+    .highlight-box strong {
+      color: var(--yale-blue);
+    }
+
+    .warning-box {
+      background: #fff3cd;
+      border-left: 4px solid #ff9800;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 4px;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+      padding: 2.5rem;
+      border-radius: 8px;
+      text-align: center;
+      margin: 3rem 0 2rem 0;
+    }
+
+    .cta-section h3 {
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .cta-section p {
+      color: rgba(255, 255, 255, 0.95);
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-button {
+      background: var(--white);
+      color: var(--yale-blue);
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-block;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    /* FAQs */
+    .faq-section {
+      margin-top: 3rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      background: var(--yale-light);
+      padding: 1.25rem;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--yale-blue);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.3s;
+    }
+
+    .faq-question:hover {
+      background: #d5dff0;
+    }
+
+    .faq-toggle {
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+
+    .faq-answer {
+      padding: 1.25rem;
+      display: none;
+      background: var(--white);
+      line-height: 1.8;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-item.active .faq-toggle {
+      transform: rotate(180deg);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--yale-deep);
+      color: var(--white);
+      padding: 2rem;
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-links {
+      margin: 1rem 0;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--white);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Reading Time Badge */
+    .reading-time {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    /* Category Badge */
+    .category-badge {
+      display: inline-block;
+      background: var(--yale-light);
+      color: var(--yale-blue);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .article-header h1 {
+        font-size: 1.75rem;
+      }
+
+      .nav-links {
+        gap: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .comparison-table {
+        font-size: 0.85rem;
+      }
+
+      .comparison-table th,
+      .comparison-table td {
+        padding: 0.75rem;
+      }
+
+      .feature-label {
+        width: auto;
+      }
+
+      .article-meta {
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="/" class="nav-logo">Sayfe.ai</a>
+      <ul class="nav-links">
+        <li><a href="/#how-it-works">How It Works</a></li>
+        <li><a href="/#industries">Industries</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/get-started" class="nav-cta">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <h1>Custom GPTs Stop Running December 11: What ChatGPT Business Teams Should Do Today</h1>
+    <div class="article-meta">
+      <div class="meta-item">
+        <span>December 10, 2026</span>
+      </div>
+      <div class="meta-item">
+        <span>📖 9 min read</span>
+      </div>
+      <div class="meta-item">
+        <span>✍️ Sayfe.ai</span>
+      </div>
+    </div>
+  </header>
+
+  <article class="article-container">
+    <div class="category-badge">News &amp; Trends</div>
+    <div class="reading-time">9 min read</div>
+
+    <div class="article-content">
+      <p class="disclosure" style="font-size:0.9rem;color:var(--text-gray);border-left:3px solid var(--accent);padding-left:0.75rem;"><strong>Disclosure:</strong> Sayfe.ai is an Authorized OpenAI Service Partner in OpenAI's SMB Channel Partner Program. OpenAI may pay Sayfe.ai a referral commission for qualifying ChatGPT Business signups. Pricing promotions described here are set by OpenAI, not by Sayfe.ai, and Sayfe.ai adds no markup.</p>
+
+      <p><strong>Short answer:</strong> OpenAI's help center lists <strong>December 11, 2026</strong> as the scheduled retirement date for custom GPTs, with one line: "Custom GPTs stop running." The replacement is <strong>plugins in ChatGPT</strong>. If your team relies on a custom GPT for proposals, intake, SOPs or customer replies, the person who built it (or a workspace admin) should open it today and use the migration option to turn it into a plugin. Then share the plugin with your team, because it starts private. If the GPT used custom actions to call another app, that part will not come across, and you will need to rebuild it.</p>
+
+      <p>The rest of this post covers what OpenAI's own retirement FAQ says, what survives the migration and what doesn't, a 30-minute triage plan for a small team, and what this means if you're still deciding between ChatGPT Plus and ChatGPT Business.</p>
+
+      <div class="highlight-box">
+        <strong>The 60-second version:</strong>
+        <ul style="margin:0.75rem 0 0 1.25rem;">
+          <li><strong>Date:</strong> December 11, 2026. OpenAI says the transition "affects all ChatGPT plans," but adds that "plan-specific availability and exceptions may vary."</li>
+          <li><strong>What happens:</strong> custom GPTs "stop running and leave the GPT directory."</li>
+          <li><strong>Replacement:</strong> plugins. Your GPT's instructions become a <em>skill</em>; connected apps come along as <em>apps</em>.</li>
+          <li><strong>Doesn't transfer:</strong> custom actions, the GPT's selected model, and (possibly) conversation starters and past chats.</li>
+          <li><strong>Who can migrate:</strong> the GPT's creator or a workspace admin, and only for published GPTs.</li>
+        </ul>
+      </div>
+
+      <h2>What OpenAI Has Actually Said</h2>
+
+      <p>The source to trust is OpenAI's <a href="https://help.openai.com/en/articles/20001519" target="_blank" rel="noopener">Custom GPT retirement and migration FAQ</a>. Its timeline ends with a single entry for December 11, 2026: "Scheduled retirement. Custom GPTs stop running." <a href="https://campustechnology.com/articles/2026/10/05/openai-discontinuing-custom-gpts-and-moving-to-plugin-architecture.aspx" target="_blank" rel="noopener">Campus Technology reported the same date</a> on October 5, quoting OpenAI that "Custom GPT retirement is currently scheduled for Dec. 11, 2026."</p>
+
+      <p>Three details in the FAQ matter for a small business:</p>
+
+      <ul>
+        <li><strong>It covers every plan, but the detailed schedule is written for Enterprise.</strong> OpenAI says the change affects all ChatGPT plans, and that its detailed dates and admin guidance describe the Enterprise transition. ChatGPT Business isn't named separately. In practice, that means you should treat December 11 as your deadline and follow any in-product notice in your workspace if it says something different.</li>
+        <li><strong>GPTs keep working until retirement.</strong> Per the FAQ, GPTs remain usable until the retirement date. After that, they stop running and drop out of the GPT directory. The FAQ does not say what happens to the knowledge files inside a GPT that is never migrated. Don't count on getting them back afterwards.</li>
+        <li><strong>The migration option may not be there for everyone.</strong> OpenAI describes the migrate button as appearing "when migration is available" to your account. If you can't see it, check that the GPT is published and that plugins are enabled for your workspace, then ask your admin.</li>
+      </ul>
+
+      <p>One correction for regular readers: in May we wrote that <a href="/blog/openai-workspace-agents-chatgpt-business-replace-custom-gpts">Workspace Agents would replace custom GPTs</a> on an unannounced date. OpenAI's migration path turned out to be plugins, and the date is now set. We have updated that post.</p>
+
+      <h2>What Survives the Migration (and What Doesn't)</h2>
+
+      <p>OpenAI's FAQ and Campus Technology's report agree on how a GPT maps to a plugin. Here's the practical version:</p>
+
+      <table style="width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:0.95rem;">
+        <thead>
+          <tr style="background:var(--yale-blue);color:#fff;">
+            <th style="padding:0.75rem;text-align:left;">Part of your custom GPT</th>
+            <th style="padding:0.75rem;text-align:left;">After migration</th>
+            <th style="padding:0.75rem;text-align:left;">What to do</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Instructions</td><td style="padding:0.75rem;">Become a skill in the plugin</td><td style="padding:0.75rem;">Re-test with real prompts; output can shift</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Knowledge files</td><td style="padding:0.75rem;">Copied as plugin reference files</td><td style="padding:0.75rem;">Check the right versions came across</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Connected apps</td><td style="padding:0.75rem;">Added to the plugin as apps</td><td style="padding:0.75rem;">Each user may need to re-authorize</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Custom actions (API calls)</td><td style="padding:0.75rem;"><strong>Do not transfer</strong></td><td style="padding:0.75rem;">Rebuild with a supported connector or custom MCP server</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Selected model</td><td style="padding:0.75rem;"><strong>Does not carry over</strong></td><td style="padding:0.75rem;">Expect workspace defaults</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Conversation starters, past chats</td><td style="padding:0.75rem;">"May not copy"</td><td style="padding:0.75rem;">Screenshot or copy anything you rely on</td></tr>
+          <tr><td style="padding:0.75rem;">Sharing settings</td><td style="padding:0.75rem;">Plugin "starts private"</td><td style="padding:0.75rem;">Share it again with the people who used the GPT</td></tr>
+        </tbody>
+      </table>
+
+      <p>Two lines from OpenAI's FAQ deserve emphasis. The first: "GPT custom actions do not transfer through the migration workflow." If your GPT called your CRM, booking system or an internal API through an action, that connection is the piece that breaks. The second: "A migrated plugin may respond differently." The skill is built from your instructions, but it won't necessarily run on every request the way a GPT did. Test before your team depends on it.</p>
+
+      <p>After you migrate, the original GPT becomes read-only and its creator can't delete it. That's fine: you'll want it as a reference while you compare outputs.</p>
+
+      <h2>A 30-Minute Triage Plan for a Small Team</h2>
+
+      <p>Most small businesses don't have 50 GPTs. They have two or three that people actually use and a dozen experiments nobody has opened since spring. With one day left, triage beats perfection.</p>
+
+      <ol>
+        <li><strong>List the GPTs people actually use (5 minutes).</strong> Ask in your team channel: "Which custom GPTs did you use this month?" Anything nobody names can retire quietly.</li>
+        <li><strong>Back up what matters (5 minutes per GPT).</strong> Copy the instructions into a doc. Download the knowledge files if you don't already have the originals. Note any conversation starters you like. This is your insurance if the migration isn't available to you yet.</li>
+        <li><strong>Migrate (5 minutes per GPT).</strong> The creator or an admin opens the published GPT and selects the migration option. Drafts can't be migrated directly, so publish to your workspace first if needed.</li>
+        <li><strong>Test with 3–5 real prompts and one hard case.</strong> Use prompts your team actually sends, not toy examples. Compare against the old GPT's answers while it still exists.</li>
+        <li><strong>Share and tell people where it moved.</strong> The plugin starts private, so share it with the team, update any links in your SOPs or wiki, and post a one-line "use this now" message.</li>
+        <li><strong>Flag anything with custom actions for a rebuild.</strong> These are the ones that need a connector or an MCP server. Put them on next week's list rather than rushing them today.</li>
+      </ol>
+
+      <div class="warning-box">
+        <strong>Don't mix these up:</strong> OpenAI also launched <a href="https://openai.com/index/introducing-businesses-chatgpt/" target="_blank" rel="noopener">Businesses in ChatGPT</a> in November, where eligible ecommerce and online-service businesses can claim a profile and publish a customer-facing "Business Agent" (on December 7 OpenAI added a shareable direct link). That's a storefront for customers inside ChatGPT. It isn't a replacement for the internal GPTs your team uses. For internal workflows, the path is plugins.
+      </div>
+
+      <h2>Why Plugins Are Where the Ecosystem Is Heading</h2>
+
+      <p>Retiring a feature that many small teams spent two years building on is frustrating, and it's fair to be annoyed about the short notice for non-Enterprise plans. But the direction is clear. Plugins bundle skills, apps and reference files in one installable package, and the big software vendors are building for that format, not for GPTs.</p>
+
+      <p>The clearest example this month: on December 2, Salesforce and OpenAI <a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" target="_blank" rel="noopener">announced "ChatGPTforce"</a>, including an enhanced Salesforce plugin and a Tableau plugin for ChatGPT, both listed as "available now." Salesforce notes that "Plugins work natively inside OpenAI's dots, with access depending on plan and workspace," and advises customers to "check the availability of eligible plugins and dots within their OpenAI accounts." In short, the integrations you'll want next year will ship as plugins, and workspace plan and admin settings decide who gets them.</p>
+
+      <p>For a small business, the practical upside is that a plugin is easier to manage centrally than a scattered set of personal GPTs. If you've already been thinking about how ChatGPT's newer tools fit together, our guide to <a href="/blog/chatgpt-codex-business-plugins-small-business-2026">Codex business plugins</a> and our explainer on the <a href="/blog/chatgpt-business-shared-usage-limit-codex-december-2026">shared ChatGPT and Codex usage allowance</a> cover the other two moving pieces this month.</p>
+
+      <h2>If You're Still on ChatGPT Plus: Does This Change the Math?</h2>
+
+      <p>Many small teams built custom GPTs on individual Plus accounts and shared links around. That setup was always fragile, and this retirement shows why: every person migrates their own GPTs, shares them one by one, and nobody can see what the company actually depends on.</p>
+
+      <p>ChatGPT Business puts those tools in one workspace with admin controls, so an admin can migrate, share and retire things for the team. That's the real reason to move a team of two to five people from Plus to Business. The retirement just makes the cost of not having it visible. (Our <a href="/blog/chatgpt-business-vs-plus">Business vs Plus comparison</a> covers the full feature list.)</p>
+
+      <p>On price, OpenAI's <a href="https://help.openai.com/en/articles/8792828" target="_blank" rel="noopener">ChatGPT Business help article</a> lists Standard seats at <strong>$25 per user per month billed monthly</strong>, or <strong>$20 per user per month billed annually</strong>. Through an OpenAI partner's referral link, the first five Standard seats on monthly billing are discounted further under OpenAI's partner promotion:</p>
+
+      <table style="width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:0.95rem;">
+        <thead>
+          <tr style="background:var(--yale-blue);color:#fff;">
+            <th style="padding:0.75rem;text-align:left;">Team size (Standard seats, monthly)</th>
+            <th style="padding:0.75rem;text-align:left;">List price / month</th>
+            <th style="padding:0.75rem;text-align:left;">Through Sayfe.ai's partner link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">2</td><td style="padding:0.75rem;">$50</td><td style="padding:0.75rem;"><strong>$40</strong></td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">3</td><td style="padding:0.75rem;">$75</td><td style="padding:0.75rem;"><strong>$60</strong></td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">4</td><td style="padding:0.75rem;">$100</td><td style="padding:0.75rem;"><strong>$80</strong></td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">5</td><td style="padding:0.75rem;">$125</td><td style="padding:0.75rem;"><strong>$100</strong></td></tr>
+          <tr><td style="padding:0.75rem;">6</td><td style="padding:0.75rem;">$150</td><td style="padding:0.75rem;"><strong>$125</strong> (6th seat at $25)</td></tr>
+        </tbody>
+      </table>
+
+      <div class="highlight-box">
+        <strong>Cheaper through us: 20% off up to 5 seats for 48 months — partner-only offer.</strong> OpenAI's partner promotion applies only through a partner referral link like Sayfe.ai's, not when you buy direct at chatgpt.com. The figures above are OpenAI's monthly Standard-seat examples; confirm the price on the checkout screen before you pay. Full details: <a href="/blog/chatgpt-business-20-percent-off-partner-promotion-2026">how the 20% partner promotion works</a>.
+      </div>
+
+      <p>Being honest about the limits: a discount isn't a reason to switch plans on its own, and moving to Business won't migrate your old personal GPTs for you. Each creator still needs to run the migration from the account where the GPT lives. What Business gives you is one place to rebuild them properly. If you run a professional-services firm or a law practice, our <a href="/professional-services">professional services</a> and <a href="/legal">legal</a> pages show the workflows we usually rebuild first.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-section">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>When do custom GPTs stop working?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>OpenAI's Custom GPT retirement and migration FAQ lists December 11, 2026 as the scheduled retirement date: "Custom GPTs stop running." OpenAI says the transition affects all ChatGPT plans, though plan-specific availability and exceptions may vary, so check for any notice in your own workspace.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What replaces custom GPTs in ChatGPT Business?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Plugins. Migrating a published GPT creates a plugin in which the GPT's instructions become a skill, its knowledge files become reference files, and its connected apps are added as apps. The plugin starts private, so it has to be shared with your team again.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Do custom actions carry over when I migrate a GPT to a plugin?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>No. OpenAI states that "GPT custom actions do not transfer through the migration workflow." They need to be rebuilt with a supported connector or a custom MCP server. The GPT's selected model also does not carry over.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Who can migrate a custom GPT?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>The GPT's creator or a workspace admin, and only for a published GPT; drafts cannot be migrated directly. If the migration option is missing, migration may not yet be available to your account, or plugins may be turned off in your workspace.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Is ChatGPT Business cheaper through a partner?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Yes, for small teams. OpenAI's partner promotion gives 20% off up to five ChatGPT Business Standard seats for 48 months, applied only through a partner referral link such as Sayfe.ai's. On monthly billing, 4 seats cost $80 instead of $100, and 6 seats cost $125 (five discounted seats plus one at $25).</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cta-section">
+        <h3>Move Your Team to ChatGPT Business, for Less</h3>
+        <p>20% off up to 5 seats for 48 months — partner-only offer. Request your Sayfe.ai setup link and we'll help you rebuild your most-used GPTs as plugins, with workspace setup and onboarding included at no charge.</p>
+        <a href="/get-started" class="cta-button">Get Started Today</a>
+      </div>
+
+      <p style="margin-top:2rem;font-size:0.9rem;color:var(--text-gray);"><strong>Sources:</strong> <a href="https://help.openai.com/en/articles/20001519" target="_blank" rel="noopener">OpenAI Help Center, Custom GPT retirement and migration FAQ</a>; <a href="https://campustechnology.com/articles/2026/10/05/openai-discontinuing-custom-gpts-and-moving-to-plugin-architecture.aspx" target="_blank" rel="noopener">Campus Technology, Oct 5, 2026</a>; <a href="https://help.openai.com/en/articles/8792828" target="_blank" rel="noopener">OpenAI Help Center, ChatGPT Business overview</a>; <a href="https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/" target="_blank" rel="noopener">Salesforce, Dec 2, 2026</a>; <a href="https://openai.com/index/introducing-businesses-chatgpt/" target="_blank" rel="noopener">OpenAI, Introducing Businesses in ChatGPT</a>.</p>
+
+      <p style="margin-top: 3rem; text-align: center; font-size: 0.9rem; color: var(--text-gray);">
+        <strong>About Sayfe.ai:</strong> Sayfe.ai is an Authorized OpenAI Service Partner, headquartered in Houston. We help small and medium-sized businesses set up and get value from ChatGPT Business, and build tailored AI agents for teams that outgrow it.
+      </p>
+    </div>
+  </article>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 Sayfe.ai. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/blog">Blog</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/contact">Contact</a>
+      </div>
+      <p style="margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.8;">Sayfe.ai is an Authorized OpenAI Service Partner.</p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Custom GPTs Stop Running December 11: What ChatGPT Business Teams Should Do Today",
+  "description": "OpenAI retires custom GPTs on December 11, 2026 and replaces them with plugins. What transfers, what breaks (custom actions), a 30-minute triage plan for small teams, and the 2–5 seat pricing math.",
+  "image": "https://sayfeai.com/og-image-blog.png",
+  "datePublished": "2026-12-10T00:00:00Z",
+  "dateModified": "2026-12-10T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "Sayfe.ai",
+    "url": "https://sayfeai.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Sayfe.ai",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://sayfeai.com/logo.png"
+    }
+  },
+  "articleSection": "News & Trends",
+  "keywords": "custom gpts retiring, custom gpt retirement december 11, migrate custom gpt to plugin, chatgpt plugins business, chatgpt business custom gpts, what happens to custom gpts",
+  "wordCount": "1991",
+  "timeRequired": "PT9M",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://sayfeai.com/blog/custom-gpts-retire-december-11-chatgpt-business-plugins-2026"
+  },
+  "url": "https://sayfeai.com/blog/custom-gpts-retire-december-11-chatgpt-business-plugins-2026"
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When do custom GPTs stop working?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OpenAI's Custom GPT retirement and migration FAQ lists December 11, 2026 as the scheduled retirement date: \"Custom GPTs stop running.\" OpenAI says the transition affects all ChatGPT plans, though plan-specific availability and exceptions may vary, so check for any notice in your own workspace."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What replaces custom GPTs in ChatGPT Business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Plugins. Migrating a published GPT creates a plugin in which the GPT's instructions become a skill, its knowledge files become reference files, and its connected apps are added as apps. The plugin starts private, so it has to be shared with your team again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do custom actions carry over when I migrate a GPT to a plugin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. OpenAI states that \"GPT custom actions do not transfer through the migration workflow.\" They need to be rebuilt with a supported connector or a custom MCP server. The GPT's selected model also does not carry over."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who can migrate a custom GPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The GPT's creator or a workspace admin, and only for a published GPT; drafts cannot be migrated directly. If the migration option is missing, migration may not yet be available to your account, or plugins may be turned off in your workspace."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is ChatGPT Business cheaper through a partner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for small teams. OpenAI's partner promotion gives 20% off up to five ChatGPT Business Standard seats for 48 months, applied only through a partner referral link such as Sayfe.ai's. On monthly billing, 4 seats cost $80 instead of $100, and 6 seats cost $125 (five discounted seats plus one at $25)."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://sayfeai.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://sayfeai.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Custom GPTs Stop Running December 11: What ChatGPT Business Teams Should Do Today",
+      "item": "https://sayfeai.com/blog/custom-gpts-retire-december-11-chatgpt-business-plugins-2026"
+    }
+  ]
+}
+  </script>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', function() {
+        const faqItem = this.parentElement;
+        faqItem.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
