@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Do Lawyers Have to Disclose ChatGPT Use to the Court? The AI Filing Rules That Start January 1, 2027</title>
+  <meta name="description" content="From January 1, 2027, California requires lawyers to disclose AI use to the court, while the Tenth Circuit and Texas require human citation checks but no disclosure. What each rule says and how a small firm should set up ChatGPT.">
+  <meta name="keywords" content="do lawyers have to disclose ai use to court, chatgpt for law firms, texas rule 13 ai, california sb 574 attorneys ai, tenth circuit rule 46.5, ai standing orders lawyers">
+  <meta name="author" content="Sayfe.ai">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sayfeai.com/blog/do-lawyers-have-to-disclose-ai-use-court-rules-january-2027">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Do Lawyers Have to Disclose ChatGPT Use to the Court? The AI Filing Rules That Start January 1, 2027">
+  <meta property="og:description" content="From January 1, 2027, California requires lawyers to disclose AI use to the court, while the Tenth Circuit and Texas require human citation checks but no disclosure. What each rule says and how a small firm should set up ChatGPT.">
+  <meta property="og:url" content="https://sayfeai.com/blog/do-lawyers-have-to-disclose-ai-use-court-rules-january-2027">
+  <meta property="og:image" content="https://sayfeai.com/og-image-blog.png">
+  <meta property="og:site_name" content="Sayfe.ai">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Do Lawyers Have to Disclose ChatGPT Use to the Court? The AI Filing Rules That Start January 1, 2027">
+  <meta name="twitter:description" content="From January 1, 2027, California requires lawyers to disclose AI use to the court, while the Tenth Circuit and Texas require human citation checks but no disclosure. What each rule says and how a small firm should set up ChatGPT.">
+  <meta name="twitter:image" content="https://sayfeai.com/og-image-blog.png">
+  <meta property="article:published_time" content="2026-12-15T00:00:00Z">
+  <meta property="article:author" content="Sayfe.ai">
+  <meta property="article:section" content="Legal">
+  <meta property="article:tag" content="ChatGPT Business">
+  <meta property="article:tag" content="Law Firms">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --yale-blue: #0f3460;
+      --yale-deep: #0a2240;
+      --yale-mid: #1a4a7a;
+      --yale-light: #e8eef6;
+      --accent: #2d8cf0;
+      --text-dark: #1a1a1a;
+      --text-gray: #666;
+      --border: #ddd;
+      --success: #10b981;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: 'Figtree', sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      background-color: var(--white);
+    }
+
+    /* Navigation */
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--yale-blue);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-dark);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--yale-blue);
+      color: var(--white);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .nav-cta:hover {
+      background: var(--yale-mid);
+    }
+
+    /* Article Header */
+    .article-header {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .article-header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+      opacity: 0.95;
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Article Content */
+    .article-container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 1.8rem;
+      color: var(--yale-blue);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content h3 {
+      font-size: 1.3rem;
+      color: var(--yale-mid);
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .article-content p {
+      margin-bottom: 1rem;
+      color: var(--text-dark);
+      line-height: 1.8;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      margin: 1rem 0 1rem 2rem;
+      line-height: 1.8;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .article-content strong {
+      color: var(--yale-blue);
+      font-weight: 600;
+    }
+
+    .article-content a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .article-content a:hover {
+      text-decoration: underline;
+    }
+
+    /* Comparison Table */
+    .comparison-table-wrapper {
+      margin: 2rem 0;
+      overflow-x: auto;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .comparison-table thead {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+    }
+
+    .comparison-table th {
+      padding: 1.25rem;
+      text-align: left;
+      font-weight: 600;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .comparison-table th:last-child {
+      border-right: none;
+    }
+
+    .comparison-table td {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+    }
+
+    .comparison-table td:last-child {
+      border-right: none;
+    }
+
+    .comparison-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .comparison-table tbody tr:nth-child(odd) {
+      background-color: var(--yale-light);
+    }
+
+    .feature-label {
+      font-weight: 600;
+      color: var(--yale-blue);
+      width: 200px;
+    }
+
+    .checkmark {
+      color: var(--success);
+      font-weight: bold;
+      font-size: 1.25rem;
+    }
+
+    .xmark {
+      color: #ef4444;
+      font-weight: bold;
+      font-size: 1.25rem;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--yale-light);
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 4px;
+    }
+
+    .highlight-box strong {
+      color: var(--yale-blue);
+    }
+
+    .warning-box {
+      background: #fff3cd;
+      border-left: 4px solid #ff9800;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 4px;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+      padding: 2.5rem;
+      border-radius: 8px;
+      text-align: center;
+      margin: 3rem 0 2rem 0;
+    }
+
+    .cta-section h3 {
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .cta-section p {
+      color: rgba(255, 255, 255, 0.95);
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-button {
+      background: var(--white);
+      color: var(--yale-blue);
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-block;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    /* FAQs */
+    .faq-section {
+      margin-top: 3rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      background: var(--yale-light);
+      padding: 1.25rem;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--yale-blue);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.3s;
+    }
+
+    .faq-question:hover {
+      background: #d5dff0;
+    }
+
+    .faq-toggle {
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+
+    .faq-answer {
+      padding: 1.25rem;
+      display: none;
+      background: var(--white);
+      line-height: 1.8;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-item.active .faq-toggle {
+      transform: rotate(180deg);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--yale-deep);
+      color: var(--white);
+      padding: 2rem;
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-links {
+      margin: 1rem 0;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--white);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Reading Time Badge */
+    .reading-time {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    /* Category Badge */
+    .category-badge {
+      display: inline-block;
+      background: var(--yale-light);
+      color: var(--yale-blue);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .article-header h1 {
+        font-size: 1.75rem;
+      }
+
+      .nav-links {
+        gap: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .comparison-table {
+        font-size: 0.85rem;
+      }
+
+      .comparison-table th,
+      .comparison-table td {
+        padding: 0.75rem;
+      }
+
+      .feature-label {
+        width: auto;
+      }
+
+      .article-meta {
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="/" class="nav-logo">Sayfe.ai</a>
+      <ul class="nav-links">
+        <li><a href="/#how-it-works">How It Works</a></li>
+        <li><a href="/#industries">Industries</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/get-started" class="nav-cta">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <header class="article-header">
+    <h1>Do Lawyers Have to Disclose ChatGPT Use to the Court? The AI Filing Rules That Start January 1, 2027</h1>
+    <div class="article-meta">
+      <div class="meta-item">
+        <span>December 15, 2026</span>
+      </div>
+      <div class="meta-item">
+        <span>📖 10 min read</span>
+      </div>
+      <div class="meta-item">
+        <span>✍️ Sayfe.ai</span>
+      </div>
+    </div>
+  </header>
+
+  <article class="article-container">
+    <div class="category-badge">Legal</div>
+    <div class="reading-time">10 min read</div>
+
+    <div class="article-content">
+      <p class="disclosure" style="font-size:0.9rem;color:var(--text-gray);border-left:3px solid var(--accent);padding-left:0.75rem;"><strong>Disclosure:</strong> Sayfe.ai is an Authorized OpenAI Service Partner in OpenAI's SMB Channel Partner Program. OpenAI may pay Sayfe.ai a referral commission for qualifying ChatGPT Business signups. The promotion described here is set by OpenAI; it is not a Sayfe.ai discount, and it does not change what Sayfe.ai earns. This article is general information, not legal advice; check your own court's rules and your bar's guidance.</p>
+
+      <p><strong>Short answer:</strong> it depends on the court, and on January 1, 2027 the answer changes in three big places. California's new law (SB 574) requires California attorneys to disclose generative AI use to the court. The Tenth Circuit and, according to a December 11 roundup, Texas state courts will not ask you to disclose AI at all. Instead, the person who signs the filing vouches that every citation and quotation is real and was checked. Some individual federal judges go further, from a signed AI certification on every filing to an outright ban.</p>
+
+      <p>For a small firm, the important point is that these rules now carry the same message: <strong>using ChatGPT is allowed; filing something nobody verified is not.</strong> This post covers what each rule says, what it means for a two- to five-lawyer practice, and how to set up ChatGPT so that your firm can show its verification work.</p>
+
+      <h2>What Changes on January 1, 2027</h2>
+
+      <p>Three rules take effect on the same day. They differ in the one thing most lawyers ask about, which is whether you have to tell the court you used AI.</p>
+
+      <table style="width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:0.95rem;">
+        <thead>
+          <tr style="background:var(--yale-blue);color:#fff;">
+            <th style="padding:0.75rem;text-align:left;">Rule</th>
+            <th style="padding:0.75rem;text-align:left;">Applies to</th>
+            <th style="padding:0.75rem;text-align:left;">Disclose AI use?</th>
+            <th style="padding:0.75rem;text-align:left;">What the signer must do</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;"><strong>California SB 574</strong> (signed Sept. 30, 2026)</td><td style="padding:0.75rem;">All California-licensed attorneys; filings in any California court</td><td style="padding:0.75rem;"><strong>Yes</strong>, for documents submitted to the court (form not prescribed)</td><td style="padding:0.75rem;">Personally verify every citation; keep confidential data out of AI tools that aren't access-restricted</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;"><strong>Tenth Circuit Rule 46.5</strong></td><td style="padding:0.75rem;">Briefs, motions and papers in the U.S. Court of Appeals for the Tenth Circuit</td><td style="padding:0.75rem;">No</td><td style="padding:0.75rem;">Certify a human checked that each authority exists, is quoted accurately and supports the point</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;"><strong>Texas Rule of Civil Procedure 13</strong> (and TRAP 9)</td><td style="padding:0.75rem;">Texas state-court filings</td><td style="padding:0.75rem;">No</td><td style="padding:0.75rem;">Represent that the filing was reviewed and that citations, quotations and holdings are "not fabricated"</td></tr>
+          <tr><td style="padding:0.75rem;"><strong>Individual judges' standing orders</strong></td><td style="padding:0.75rem;">That judge's docket only</td><td style="padding:0.75rem;">Varies: some require it, some ban AI outright</td><td style="padding:0.75rem;">Whatever the order says; read it before every new case</td></tr>
+        </tbody>
+      </table>
+
+      <h3>California: disclosure, verification and a confidentiality rule</h3>
+
+      <p>Governor Newsom signed SB 574 on September 30, 2026, and it takes effect January 1, 2027, according to <a href="https://www.ropesgray.com/en/insights/alerts/2026/10/california-enacts-sb-574-nations-first-law-governing-attorneys-use-of-generative-artificial" rel="noopener" target="_blank">Ropes &amp; Gray</a> and <a href="https://www.hklaw.com/en/insights/publications/2026/10/california-enacts-rules-governing-lawyers-use-of-generative-ai" rel="noopener" target="_blank">Holland &amp; Knight</a>. As Ropes &amp; Gray summarizes it, the law requires attorneys to "[d]isclose the use of generative artificial intelligence to the court for all documents submitted to the court," to take reasonable steps to verify AI output "including, but not limited to, the accuracy of all case and statutory citations," and never to "delegate the practice of law to generative artificial intelligence." Filed papers may not contain citations the responsible attorney "has not personally verified." That applies to every citation, not only the ones AI produced.</p>
+
+      <p>The law doesn't say how or when to disclose. Holland &amp; Knight notes that the disclosure duty can be read as applying filing by filing or more broadly, and suggests disclosing in each filing where AI was used as the cautious course. The law also bars entering confidential or nonpublic client information into a generative AI system unless access "is restricted to the attorney and persons authorized by the attorney." Both firms read that as a problem for public consumer chatbots. That provision matters most when you choose a tool, and we come back to it below.</p>
+
+      <h3>Tenth Circuit: verify everything, disclose nothing</h3>
+
+      <p>The <a href="https://www.abajournal.com/news/article/10th-circuit-addresses-ai-hallucinations-with-new-fact-check-rule" rel="noopener" target="_blank">ABA Journal</a> reported on November 25 that the Tenth Circuit had posted a new rule requiring "human verification of all cited authorities and quotations." <a href="https://www.duanemorris.com/alerts/tenth_circuit_will_require_human_verification_citations_with_without_ai_1226.html" rel="noopener" target="_blank">Duane Morris</a> explains that from January 1, 2027, the signer must certify that a human independently checked the authorities before filing, and that "Rule 46.5 requires neither a separate AI-use declaration nor identification of the research tool." The duty applies whether or not anyone used AI.</p>
+
+      <h3>Texas: "not fabricated" becomes part of your signature</h3>
+
+      <p>This matters most to Houston firms and the rest of the state. In June, the Supreme Court of Texas preliminarily approved amendments to Rule 13 and the appellate rules (<a href="https://dev.txcourts.gov/media/yctkrbih/269054.pdf" rel="noopener" target="_blank">Misc. Docket No. 26-9054</a>). Under the proposed text, signing a filing represents that the signer "reviewed the filing and verified its accuracy, including that the legal citations, quotations, and holdings are not fabricated." The court's comment says the change is "adopted principally to address concerns about the improper use of artificial intelligence in filings," and that verifying accuracy matters "regardless of whether artificial intelligence was used." The court's <a href="https://www.txcourts.gov/supreme/administrative-orders/rules-advisories/" rel="noopener" target="_blank">rules index</a> lists final approval on December 4, 2026 (Misc. Docket No. 26-9092). <a href="https://law-tech.ai/knowledge/court-ai-rules-lawyers-2026/" rel="noopener" target="_blank">Law Tech AI's December 11 roundup</a> reports that the final rule takes effect January 1, 2027. We couldn't open the final order itself, so read it on txcourts.gov before relying on the exact wording. Nothing in the proposal requires you to disclose which tools you used.</p>
+
+      <div class="warning-box">
+        <strong>Standing orders are the trap.</strong> Statewide rules set the floor; individual judges can go well beyond it. U.S. District Judge Nina Y. Wang (D. Colo.) requires an "AI Certification regarding the use, or non-use, of generative AI" on <em>every</em> filing (<a href="https://www.cod.uscourts.gov/Portals/0/Documents/Judges/NYW/NYW_Standing_Order_Regarding_AI_Certification.pdf" rel="noopener" target="_blank">order revised December 1, 2026</a>). In <em>Rapport v. Chapiro</em> (N.D. Ohio, Dec. 7, 2026), a standing order banned attorneys from using AI to prepare filings, and the court struck a 222-page memorandum and set a show-cause hearing. The court rejected the argument that the client, not counsel, had used the AI, saying the ban "does not contain a carveout" for lawyers who reviewed the filing thoroughly (<a href="https://edrm.net/2026/12/violation-of-total-ban-on-use-of-a-i-for-filings-submitted-to-the-court-leads-to-sanctions/" rel="noopener" target="_blank">EDRM, Dec. 10</a>).
+      </div>
+
+      <h2>What This Means for a Two- to Five-Lawyer Firm</h2>
+
+      <p>A big firm has a knowledge-management team to track this. A small firm has whoever reads the local rules the night before a deadline. Four practical consequences follow:</p>
+
+      <ol>
+        <li><strong>The real risk is verification.</strong> In the Tenth Circuit and, per the reports above, in Texas, you never have to tell the court you used ChatGPT. You do have to stand behind every citation. A practice that checks every cite against the actual reporter is already compliant. A practice that pastes AI output into a brief is exposed whether or not it discloses.</li>
+        <li><strong>California lawyers need a disclosure habit.</strong> Until courts or the State Bar say what disclosure should look like, a short, consistent sentence in filings where AI helped draft or research is the cautious course, as Holland &amp; Knight suggests. Decide the wording once at firm level so each lawyer isn't improvising it.</li>
+        <li><strong>Your tool choice is now partly a compliance question.</strong> SB 574's access-restriction condition, and the bar ethics guidance before it, means "a lawyer's personal ChatGPT account" is the wrong answer. The firm needs a workspace it controls.</li>
+        <li><strong>You need a record.</strong> When a judge asks "how was this verified?", "we read it" is a weak answer. A checklist and a named verifier on each filing is a strong one.</li>
+      </ol>
+
+      <p>We covered the sanctions side in more depth in <a href="/blog/chatgpt-legal-research-hallucinated-citations-small-law-firm-2026">how small firms avoid fake-citation sanctions</a>, and the confidentiality side in <a href="/blog/is-chatgpt-confidential-for-lawyers-chatgpt-business-2026">is ChatGPT confidential for lawyers?</a></p>
+
+      <h2>Setting Up ChatGPT So You Can Show Your Work</h2>
+
+      <p>None of these rules tells you which product to use. What they reward is a firm that can show its process. A sensible small-firm setup looks like this:</p>
+
+      <ul>
+        <li><strong>One firm workspace, not personal accounts.</strong> ChatGPT Business gives the firm an admin-controlled workspace. OpenAI's <a href="https://openai.com/business/pricing/" rel="noopener" target="_blank">pricing page</a> lists "No training on your business data by default" for Business. Whether a given setup satisfies California's access-restriction language is a judgment for you and your ethics counsel. A firm-controlled workspace is a much easier argument to make than someone's personal Plus account.</li>
+        <li><strong>A shared "filing verification" project.</strong> Keep a project with your checklist: every authority pulled from Westlaw, Lexis or the official reporter; every quotation matched to the page; every proposition read in context; the verifier's name and date. ChatGPT can prepare the checklist from a draft. A human completes it.</li>
+        <li><strong>Use AI where these rules don't bite.</strong> Intake summaries, engagement-letter drafts, client update emails, deposition outlines and first-pass issue spotting don't put citations in front of a judge. Our <a href="/blog/chatgpt-for-solo-attorneys-intake-engagement-letters-conflict-checks-2026">solo attorney guide</a> covers those workflows.</li>
+        <li><strong>A standing-order check at case opening.</strong> Add "read the assigned judge's AI order" to your new-matter checklist, next to the scheduling order. That one step is how you find out about a ban like the one in <em>Rapport</em> before you file, not after.</li>
+      </ul>
+
+      <p>A note on OpenAI's legal-specific model: OpenAI's <a href="https://openai.com/index/astra-law-6-2/" rel="noopener" target="_blank">Astra for Law</a> pairs its newest model with a legal search index and, in OpenAI's own testing, the lowest material-hallucination rate of the models it compared. OpenAI says it is available to ChatGPT Enterprise customers through its Trusted Access Program. It is not part of ChatGPT Business, and even OpenAI frames its answers as authorities "the lawyer can examine for herself." Better models reduce the error rate. They don't change who signs the brief.</p>
+
+      <h2>What It Costs a Small Practice</h2>
+
+      <p>ChatGPT Business Standard lists at $25 per user per month on monthly billing, or $20 on annual billing (<a href="https://openai.com/business/pricing/" rel="noopener" target="_blank">OpenAI pricing</a>). Small firms are the sweet spot for OpenAI's partner promotion, which takes <strong>20% off up to five Standard seats for 48 months</strong>, applied through an OpenAI partner's referral link and not available buying direct at chatgpt.com. The <a href="/blog/chatgpt-business-20-percent-off-partner-promotion-2026">full promotion explainer is here</a>. On monthly Standard seats:</p>
+
+      <table style="width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:0.95rem;">
+        <thead>
+          <tr style="background:var(--yale-blue);color:#fff;">
+            <th style="padding:0.75rem;text-align:left;">Firm size</th>
+            <th style="padding:0.75rem;text-align:left;">Buying direct / month</th>
+            <th style="padding:0.75rem;text-align:left;">Through a partner link / month</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">2 (lawyer + paralegal)</td><td style="padding:0.75rem;">$50</td><td style="padding:0.75rem;"><strong>$40</strong></td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">3</td><td style="padding:0.75rem;">$75</td><td style="padding:0.75rem;"><strong>$60</strong></td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">4</td><td style="padding:0.75rem;">$100</td><td style="padding:0.75rem;"><strong>$80</strong></td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">5</td><td style="padding:0.75rem;">$125</td><td style="padding:0.75rem;"><strong>$100</strong></td></tr>
+          <tr><td style="padding:0.75rem;">6 (5 discounted + 1 at list)</td><td style="padding:0.75rem;">$150</td><td style="padding:0.75rem;"><strong>$125</strong></td></tr>
+        </tbody>
+      </table>
+
+      <p>For a four-person practice that is $240 a year saved, for four years, on the same product. OpenAI's examples cover monthly Standard seats; if you want annual billing, confirm the discounted rate at checkout. Sayfe.ai adds no markup. What we add is setup: the firm workspace, admin controls, a filing-verification project and a legal <a href="/ai-agent-library">Starter Pack</a>. More on our <a href="/legal">legal practice page</a>.</p>
+
+      <div class="highlight-box">
+        <strong>The one-page version:</strong> On January 1, California requires disclosure and personal citation checks; the Tenth Circuit and Texas require verification but not disclosure; individual judges may require more. Put the firm on one controlled workspace, keep a verification checklist with a named human on every filing, and read each judge's AI order at case opening.
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-section">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Do lawyers have to disclose ChatGPT use to the court?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Only where a rule or order says so. From January 1, 2027, California's SB 574 requires California attorneys to disclose generative AI use for documents submitted to the court. The Tenth Circuit's Rule 46.5 and the Texas Rule 13 amendments require human verification of citations but no AI disclosure. Individual judges' standing orders can require a certification on every filing, or ban AI entirely.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>What does the new Texas Rule 13 require?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Under the amendments the Supreme Court of Texas preliminarily approved in June 2026 (Misc. Docket No. 26-9054), signing a filing represents that the signer reviewed it and verified that its citations, quotations and holdings are "not fabricated." The court's rules index lists final approval on December 4, 2026 (Misc. Docket No. 26-9092), and secondary reports give January 1, 2027 as the effective date. Check the final order on txcourts.gov for the exact wording.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can a California lawyer use ChatGPT with client information under SB 574?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>SB 574 bars entering confidential or nonpublic information into a generative AI system unless access is restricted to the attorney and people the attorney authorizes. Law firm commentators read that as ruling out public consumer chatbots. A firm-controlled workspace such as ChatGPT Business, where OpenAI does not train on business data by default, is a stronger position, but whether your setup qualifies is a judgment for you and your ethics counsel.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Is Astra for Law available on ChatGPT Business?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Not as of December 2026. OpenAI says ChatGPT Enterprise customers can request Astra for Law through its Trusted Access Program. Small firms on ChatGPT Business use the standard models, which is why human citation checks remain essential.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How much does ChatGPT Business cost a small law firm?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>List price is $25 per user per month on monthly billing. Through an OpenAI partner's referral link, OpenAI's partner promotion takes 20% off up to five Standard seats for 48 months: a 4-person firm pays $80 a month instead of $100, and a 6-person firm pays $125 instead of $150.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cta-section">
+        <h3>Set Up a Verifiable AI Workflow Before January 1</h3>
+        <p>20% off up to 5 seats for 48 months — partner-only offer. Request your Sayfe.ai setup link: OpenAI's partner promotion is attached automatically, and we set up your firm workspace, admin controls and filing-verification project at no charge.</p>
+        <a href="/get-started" class="cta-button">Get Started Today</a>
+      </div>
+
+      <p style="margin-top: 3rem; text-align: center; font-size: 0.9rem; color: var(--text-gray);">
+        <strong>About Sayfe.ai:</strong> Sayfe.ai is an Authorized OpenAI Service Partner headquartered in Houston, Texas. We help small and medium-sized businesses and law practices implement and optimize ChatGPT Business. Related reading: <a href="/blog/chatgpt-for-law-firms">ChatGPT for law firms</a>.
+      </p>
+    </div>
+  </article>
+
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 Sayfe.ai. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/blog">Blog</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/contact">Contact</a>
+      </div>
+      <p style="margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.8;">Sayfe.ai is an Authorized OpenAI Service Partner.</p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Do Lawyers Have to Disclose ChatGPT Use to the Court? The AI Filing Rules That Start January 1, 2027",
+  "description": "From January 1, 2027, California requires lawyers to disclose AI use to the court, while the Tenth Circuit and Texas require human citation checks but no disclosure. What each rule says and how a small firm should set up ChatGPT.",
+  "image": "https://sayfeai.com/og-image-blog.png",
+  "datePublished": "2026-12-15T00:00:00Z",
+  "dateModified": "2026-12-15T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "Sayfe.ai",
+    "url": "https://sayfeai.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Sayfe.ai",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://sayfeai.com/logo.png"
+    }
+  },
+  "articleSection": "Legal",
+  "keywords": "do lawyers have to disclose ai use to court, chatgpt for law firms, texas rule 13 ai, california sb 574 attorneys ai, tenth circuit rule 46.5, ai standing orders lawyers",
+  "wordCount": "2211",
+  "timeRequired": "PT10M",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://sayfeai.com/blog/do-lawyers-have-to-disclose-ai-use-court-rules-january-2027"
+  },
+  "url": "https://sayfeai.com/blog/do-lawyers-have-to-disclose-ai-use-court-rules-january-2027"
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do lawyers have to disclose ChatGPT use to the court?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only where a rule or order says so. From January 1, 2027, California's SB 574 requires California attorneys to disclose generative AI use for documents submitted to the court. The Tenth Circuit's Rule 46.5 and the Texas Rule 13 amendments require human verification of citations but no AI disclosure. Individual judges' standing orders can require a certification on every filing, or ban AI entirely."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the new Texas Rule 13 require?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under the amendments the Supreme Court of Texas preliminarily approved in June 2026 (Misc. Docket No. 26-9054), signing a filing represents that the signer reviewed it and verified that its citations, quotations and holdings are \"not fabricated.\" The court's rules index lists final approval on December 4, 2026 (Misc. Docket No. 26-9092), and secondary reports give January 1, 2027 as the effective date. Check the final order on txcourts.gov for the exact wording."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a California lawyer use ChatGPT with client information under SB 574?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SB 574 bars entering confidential or nonpublic information into a generative AI system unless access is restricted to the attorney and people the attorney authorizes. Law firm commentators read that as ruling out public consumer chatbots. A firm-controlled workspace such as ChatGPT Business, where OpenAI does not train on business data by default, is a stronger position, but whether your setup qualifies is a judgment for you and your ethics counsel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Astra for Law available on ChatGPT Business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not as of December 2026. OpenAI says ChatGPT Enterprise customers can request Astra for Law through its Trusted Access Program. Small firms on ChatGPT Business use the standard models, which is why human citation checks remain essential."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does ChatGPT Business cost a small law firm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "List price is $25 per user per month on monthly billing. Through an OpenAI partner's referral link, OpenAI's partner promotion takes 20% off up to five Standard seats for 48 months: a 4-person firm pays $80 a month instead of $100, and a 6-person firm pays $125 instead of $150."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://sayfeai.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://sayfeai.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Do Lawyers Have to Disclose ChatGPT Use to the Court? The AI Filing Rules That Start January 1, 2027",
+      "item": "https://sayfeai.com/blog/do-lawyers-have-to-disclose-ai-use-court-rules-january-2027"
+    }
+  ]
+}
+  </script>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', function() {
+        const faqItem = this.parentElement;
+        faqItem.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
