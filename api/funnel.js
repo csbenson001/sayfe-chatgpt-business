@@ -27,8 +27,10 @@ async function check(dom, country, company) {
 
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
-  if (!G.adminOk(req)) return res.status(401).json({ error: 'unauthorized' });
   const q = req.query || {};
+  // Ad-hoc domain checks hold no lead data, so previews allow them without a token (for holdout replays).
+  const previewDomains = process.env.VERCEL_ENV === 'preview' && q.domains;
+  if (!previewDomains && !G.adminOk(req)) return res.status(401).json({ error: 'unauthorized' });
   try {
     if (q.domains) {
       const doms = String(q.domains).split(',').map(s => s.trim().toLowerCase()).filter(Boolean).slice(0, 40);

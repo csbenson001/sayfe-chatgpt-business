@@ -56,7 +56,7 @@ function classifyDomain(dom) {
 function page(title, body) {
   return `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} — Sayfe.ai</title><meta name="robots" content="noindex">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Figtree',system-ui,sans-serif;background:#0a2240;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px;text-align:center}.card{max-width:520px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:48px 36px}h1{font-size:1.6rem;margin-bottom:12px}p{color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:16px}a.btn{display:inline-block;background:#2d8cf0;color:#fff;padding:14px 32px;border-radius:100px;text-decoration:none;font-weight:600;margin-top:8px}</style></head>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Figtree',system-ui,sans-serif;background:#0a2240;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px;text-align:center}.card{max-width:520px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:48px 36px}h1{font-size:1.6rem;margin-bottom:12px}p{color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:16px}a.btn,button.btn{display:inline-block;border:0;font:inherit;font-weight:600;cursor:pointer;background:#2d8cf0;color:#fff;padding:14px 32px;border-radius:100px;text-decoration:none;font-weight:600;margin-top:8px}</style></head>
 <body><div class="card">${body}</div></body></html>`;
 }
 
