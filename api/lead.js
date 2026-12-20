@@ -5,6 +5,7 @@
  */
 const crypto = require('crypto');
 const G = require('./_gate');
+const T = require('../lib/trust');
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
 const IP_LIMIT_PER_HOUR = 5;
@@ -65,9 +66,9 @@ module.exports = async function handler(req, res) {
 
   // 6. Score.
   const message = String(b.message || '').slice(0, 2000);
-  const teamSize = String(b.team_size || '').slice(0, 20);
+  const teamSize = String(b.team_size || b.seats || '').slice(0, 20);
   const referrer = String(b.referrer || req.headers.referer || '').slice(0, 500);
-  const flags = { domain: domClass, country: country || null, turnstile, referrer_fb: /facebook\.com|fb\.com|l\.facebook/i.test(referrer), ua_present: true };
+  const flags = { existing_workspace: str(b.existing_workspace, 10), domain: domClass, country: country || null, turnstile, referrer_fb: /facebook\.com|fb\.com|l\.facebook/i.test(referrer), ua_present: true };
   let score = 0;
   if (domClass === 'business') score += 30; else if (domClass === 'webmail') score -= 20; else if (domClass === 'blocked') score -= 100;
   if (['2-5', '6-10', '2-10'].includes(teamSize)) score += 15; else if (teamSize) score += 5;
@@ -78,7 +79,20 @@ module.exports = async function handler(req, res) {
   if (b.__domain_cap) { flags.domain_cap = b.__domain_cap; score -= 100; }
   if (!flags.referrer_fb) score += 10; else score -= 10;
   if (turnstile === 'passed') score += 10; else if (turnstile === 'failed') score -= 40;
-  const status = score < 0 ? 'rejected' : 'new';
+  let status = score < 0 ? 'rejected' : 'new';
+
+  // 6b. Domain trust (MX, registration age, live homepage). Decides instant vs review.
+  if (status === 'new') {
+    try {
+      const t = await T.inspectDomain(dom);
+      flags.name_match = T.nameMatches(b.company, t._text, dom);
+      delete t._text;
+      flags.trust = t;
+      const pre = T.decideTier({ domClass, trust: t, country, turnstile, nameMatch: flags.name_match });
+      flags.tier = pre.tier; flags.reasons = pre.reasons;
+      if (pre.tier === 'reject') status = 'rejected';
+    } catch (e) { console.error('trust check failed', e.message); flags.tier = 'review'; flags.reasons = ['trust_check_error']; }
+  }
   const verify_token = status === 'new' ? crypto.randomBytes(24).toString('hex') : null;
 
   // 7. Store.
@@ -92,22 +106,24 @@ module.exports = async function handler(req, res) {
     row = rows[0];
   } catch (e) { console.error('lead insert failed', e.message); return res.status(500).json({ error: 'could not save' }); }
 
-  if (status === 'rejected') return res.status(200).json({ ok: true });
+  // Rejected: no email. The page tells a real person how to reach us; bots learn nothing useful.
+  if (status === 'rejected') return res.status(200).json({ ok: true, outcome: 'manual' });
 
-  // 8. Verification email.
+  // 8. Confirmation email. Instant-tier domains get their link on the confirm page.
+  const instant = flags.tier === 'instant';
   const link = `${G.SITE}/api/verify?t=${verify_token}`;
+  const promo = '20% off up to five ChatGPT Business Standard seats for 48 months';
+  const next = instant
+    ? `Confirm your email and your setup link appears right away, with OpenAI's partner promotion applied: ${promo}.`
+    : `Confirm your email. Your business domain needs a quick manual check, so we'll email your setup link within one business day, with OpenAI's partner promotion applied: ${promo}.`;
   try {
-    await G.sendEmail({ to: email, subject: 'Confirm your ChatGPT Business setup request — Sayfe.ai',
-      text: `Thanks for your interest in ChatGPT Business through Sayfe.ai.\n\nConfirm your request here: ${link}\n\nOnce confirmed, we review it (usually within one business day) and email your setup link with OpenAI's partner promotion applied: 20% off up to five Standard seats for 48 months.\n\nIf you didn't request this, ignore this email.\n\nSayfe.ai — OpenAI SMB Channel Partner`,
-      html: G.page('Confirm your request', `<h1>One click to confirm</h1><p>Thanks for your interest in ChatGPT Business through Sayfe.ai. Confirm your request and we'll review it, usually within one business day, then email your setup link with OpenAI's partner promotion applied: <strong style="color:#fff">20% off up to five Standard seats for 48 months</strong>.</p><a class="btn" href="${link}">Confirm my request</a><p style="margin-top:24px;font-size:.85rem">If you didn't request this, ignore this email. Sayfe.ai is an OpenAI SMB Channel Partner.</p>`) });
+    await G.sendEmail({ to: email, subject: 'Confirm your email to get your ChatGPT Business setup link — Sayfe.ai',
+      text: `Thanks for requesting ChatGPT Business through Sayfe.ai.\n\n${next}\n\n${link}\n\nIf you didn't request this, ignore this email.\n\nSayfe.ai — OpenAI SMB Channel Partner`,
+      html: G.page('Confirm your email', `<h1>One click to confirm</h1><p>${G.esc(next)}</p><a class="btn" href="${link}">Confirm and get my link</a><p style="margin-top:24px;font-size:.85rem">If you didn't request this, ignore this email. Sayfe.ai is an OpenAI SMB Channel Partner.</p>`) });
   } catch (e) { console.error('verify email failed', e.message); }
 
-  // 9. Notify Chris only for strong leads (digest covers the rest).
-  if (score >= 60 && process.env.RESEND_API_KEY) {
-    try { await G.sendEmail({ to: process.env.NOTIFY_EMAIL || 'csbenson001@gmail.com', subject: `Strong lead (${score}): ${email}`,
-      text: `${email} | ${b.company || ''} | ${teamSize} | ${country} | ${domClass}\n${message}\n\nAwaiting email verification; it will appear in the daily digest once confirmed.` }); } catch (_) {}
-  }
-  return res.status(200).json({ ok: true, id: row && row.id });
+  // No owner email here: unconfirmed requests are mostly bots. verify.js notifies on auto-issue or review.
+  return res.status(200).json({ ok: true, id: row && row.id, outcome: instant ? 'confirm_instant' : 'confirm_review' });
 };
 
 function str(v, n) { return v == null ? null : String(v).slice(0, n) || null; }
