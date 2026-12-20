@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Can a Law Firm CC a ChatGPT Dot on Client Email? Dotmail, Rule 1.6 and Privilege</title>
+  <meta name="description" content="ChatGPT dots now have their own email addresses on Business. What a small law firm can safely send a dot, why client email stays out under ABA Opinion 512 and Rule 1.6, the open privilege question, and a 20-minute setup checklist.">
+  <meta name="keywords" content="chatgpt for law firms, is chatgpt confidential for lawyers, chatgpt dots email, chatgpt dotmail lawyers, aba formal opinion 512, attorney-client privilege ai, chatgpt business law firm, rule 1.6 ai">
+  <meta name="author" content="Sayfe.ai">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sayfeai.com/blog/chatgpt-dots-dotmail-law-firm-client-email-confidentiality-privilege-2026">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Can a Law Firm CC a ChatGPT Dot on Client Email? Dotmail, Rule 1.6 and Privilege">
+  <meta property="og:description" content="ChatGPT dots now have their own email addresses on Business. What a small law firm can safely send a dot, why client email stays out under ABA Opinion 512 and Rule 1.6, the open privilege question, and a 20-minute setup checklist.">
+  <meta property="og:url" content="https://sayfeai.com/blog/chatgpt-dots-dotmail-law-firm-client-email-confidentiality-privilege-2026">
+  <meta property="og:image" content="https://sayfeai.com/og-image-blog.png">
+  <meta property="og:site_name" content="Sayfe.ai">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Can a Law Firm CC a ChatGPT Dot on Client Email? Dotmail, Rule 1.6 and Privilege">
+  <meta name="twitter:description" content="ChatGPT dots now have their own email addresses on Business. What a small law firm can safely send a dot, why client email stays out under ABA Opinion 512 and Rule 1.6, the open privilege question, and a 20-minute setup checklist.">
+  <meta name="twitter:image" content="https://sayfeai.com/og-image-blog.png">
+  <meta property="article:published_time" content="2026-12-20T00:00:00Z">
+  <meta property="article:modified_time" content="2026-12-20T00:00:00Z">
+  <meta property="article:author" content="Sayfe.ai">
+  <meta property="article:section" content="Legal">
+  <meta property="article:tag" content="ChatGPT Business">
+  <meta property="article:tag" content="Law Firms">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --yale-blue: #0f3460;
+      --yale-deep: #0a2240;
+      --yale-mid: #1a4a7a;
+      --yale-light: #e8eef6;
+      --accent: #2d8cf0;
+      --text-dark: #1a1a1a;
+      --text-gray: #666;
+      --border: #ddd;
+      --success: #10b981;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: 'Figtree', sans-serif;
+      line-height: 1.6;
+      color: var(--text-dark);
+      background-color: var(--white);
+    }
+
+    /* Navigation */
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--yale-blue);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-dark);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--yale-blue);
+      color: var(--white);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .nav-cta:hover {
+      background: var(--yale-mid);
+    }
+
+    /* Article Header */
+    .article-header {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .article-header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .article-meta {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+      opacity: 0.95;
+      flex-wrap: wrap;
+    }
+
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Article Content */
+    .article-container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    .article-content h2 {
+      font-size: 1.8rem;
+      color: var(--yale-blue);
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .article-content h3 {
+      font-size: 1.3rem;
+      color: var(--yale-mid);
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .article-content p {
+      margin-bottom: 1rem;
+      color: var(--text-dark);
+      line-height: 1.8;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      margin: 1rem 0 1rem 2rem;
+      line-height: 1.8;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .article-content strong {
+      color: var(--yale-blue);
+      font-weight: 600;
+    }
+
+    .article-content a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .article-content a:hover {
+      text-decoration: underline;
+    }
+
+    /* Comparison Table */
+    .comparison-table-wrapper {
+      margin: 2rem 0;
+      overflow-x: auto;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .comparison-table thead {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+    }
+
+    .comparison-table th {
+      padding: 1.25rem;
+      text-align: left;
+      font-weight: 600;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .comparison-table th:last-child {
+      border-right: none;
+    }
+
+    .comparison-table td {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+    }
+
+    .comparison-table td:last-child {
+      border-right: none;
+    }
+
+    .comparison-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .comparison-table tbody tr:nth-child(odd) {
+      background-color: var(--yale-light);
+    }
+
+    .feature-label {
+      font-weight: 600;
+      color: var(--yale-blue);
+      width: 200px;
+    }
+
+    .checkmark {
+      color: var(--success);
+      font-weight: bold;
+      font-size: 1.25rem;
+    }
+
+    .xmark {
+      color: #ef4444;
+      font-weight: bold;
+      font-size: 1.25rem;
+    }
+
+    /* Highlight Box */
+    .highlight-box {
+      background: var(--yale-light);
+      border-left: 4px solid var(--accent);
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 4px;
+    }
+
+    .highlight-box strong {
+      color: var(--yale-blue);
+    }
+
+    .warning-box {
+      background: #fff3cd;
+      border-left: 4px solid #ff9800;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      border-radius: 4px;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      background: linear-gradient(135deg, var(--yale-blue) 0%, var(--yale-mid) 100%);
+      color: var(--white);
+      padding: 2.5rem;
+      border-radius: 8px;
+      text-align: center;
+      margin: 3rem 0 2rem 0;
+    }
+
+    .cta-section h3 {
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .cta-section p {
+      color: rgba(255, 255, 255, 0.95);
+      margin-bottom: 1.5rem;
+    }
+
+    .cta-button {
+      background: var(--white);
+      color: var(--yale-blue);
+      padding: 1rem 2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-block;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    /* FAQs */
+    .faq-section {
+      margin-top: 3rem;
+    }
+
+    .faq-item {
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      background: var(--yale-light);
+      padding: 1.25rem;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--yale-blue);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: background 0.3s;
+    }
+
+    .faq-question:hover {
+      background: #d5dff0;
+    }
+
+    .faq-toggle {
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+
+    .faq-answer {
+      padding: 1.25rem;
+      display: none;
+      background: var(--white);
+      line-height: 1.8;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-item.active .faq-toggle {
+      transform: rotate(180deg);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--yale-deep);
+      color: var(--white);
+      padding: 2rem;
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-links {
+      margin: 1rem 0;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--white);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Reading Time Badge */
+    .reading-time {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    /* Category Badge */
+    .category-badge {
+      display: inline-block;
+      background: var(--yale-light);
+      color: var(--yale-blue);
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .article-header h1 {
+        font-size: 1.75rem;
+      }
+
+      .nav-links {
+        gap: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .comparison-table {
+        font-size: 0.85rem;
+      }
+
+      .comparison-table th,
+      .comparison-table td {
+        padding: 0.75rem;
+      }
+
+      .feature-label {
+        width: auto;
+      }
+
+      .article-meta {
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="/" class="nav-logo">Sayfe.ai</a>
+      <ul class="nav-links">
+        <li><a href="/#how-it-works">How It Works</a></li>
+        <li><a href="/#industries">Industries</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/get-started" class="nav-cta">Get Started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <h1>Can a Law Firm CC a ChatGPT Dot on Client Email? Dotmail, Rule 1.6 and Privilege</h1>
+    <div class="article-meta">
+      <div class="meta-item">
+        <span>December 20, 2026</span>
+      </div>
+      <div class="meta-item">
+        <span>📖 10 min read</span>
+      </div>
+      <div class="meta-item">
+        <span>✍️ Sayfe.ai</span>
+      </div>
+    </div>
+  </header>
+
+  <article class="article-container">
+    <div class="category-badge">Legal</div>
+    <div class="reading-time">10 min read</div>
+
+    <div class="article-content">
+      <p class="disclosure" style="font-size:0.9rem;color:var(--text-gray);border-left:3px solid var(--accent);padding-left:0.75rem;"><strong>Disclosure:</strong> Sayfe.ai is an Authorized OpenAI Service Partner in OpenAI's SMB Channel Partner Program. OpenAI may pay Sayfe.ai a referral commission for qualifying ChatGPT Business signups. The promotion described here is set by OpenAI; it is not a Sayfe.ai discount, and it does not change what Sayfe.ai earns. This article is general information, not legal or ethics advice. Check your own state's rules and ethics opinions.</p>
+
+      <p><strong>Short answer:</strong> not on client email, at least not until your firm has decided, in writing, how dots fit your confidentiality duties. In December 2026 OpenAI gave ChatGPT dots (its always-on assistants) their own email addresses on Pro and Business, and a week later let dots on Business email other people on your behalf. That makes it one click to put a whole client thread, attachments and all, in front of an AI tool. Under ABA Formal Opinion 512 you have to evaluate who can access client information before it goes into an AI tool, and for some tools you need the client's informed consent first. A dot is very useful for the firm's own mail: vendors, scheduling, CLE, bar newsletters. Keep client threads out until you've done that homework.</p>
+
+      <div class="highlight-box">
+        <strong>The 30-second version:</strong> Dots can now receive and send email, so anyone in your firm can CC one from Outlook or Gmail. Your duty of confidentiality is the same whether the AI sits behind a chat box or an email address. Do three things this week: (1) add one line to your AI policy, "no client email to dots without partner sign-off"; (2) check who in your workspace can create dots and turn on dot email; (3) give dots the firm-side jobs where there's no client information at stake.
+      </div>
+
+      <h2>What Changed in December</h2>
+
+      <p>Until this month, ChatGPT only saw what someone typed, uploaded or connected. Dots changed that in two steps. According to <a href="https://releasebot.io/updates/openai/chatgpt" target="_blank" rel="noopener">Releasebot's copy of OpenAI's release notes</a>:</p>
+
+      <ul>
+        <li><strong>December 8:</strong> "Email your dot." Email for dots began "rolling out globally to ChatGPT Pro and Business plans." A dot can take tasks by email, so you forward a thread or CC it instead of opening ChatGPT.</li>
+        <li><strong>December 15:</strong> email for dots came to Plus as a preview, and on Plus, Pro and Business a dot can now email other people on the user's behalf. On Enterprise, a dot only receives email from its own user. The same notes say that during the preview "Email is off by default," and admins turn it on in Workspace settings.</li>
+      </ul>
+
+      <p>We walked through the mechanics, including the address format, drafts-by-default and the AI sign-off on outgoing mail, in our <a href="/blog/chatgpt-dotmail-medical-dental-practice-patient-email-2026">Dotmail guide for medical and dental practices</a>. The same feature reached CPA firms with Section 7216 in the way, which we covered in <a href="/blog/chatgpt-dots-dotmail-cpa-firm-client-tax-email-section-7216-2026">our guide for tax firms</a>. Law firms have their own version of that problem.</p>
+
+      <p>The risky moment is ordinary. An associate is buried in a long thread with opposing counsel about a discovery schedule. The dot is good at summarizing and drafting, so she CCs it. The thread contains the client's settlement range from three messages back and a privileged memo as an attachment. Nobody meant to share it. It happened anyway.</p>
+
+      <h2>Rule 1.6 Doesn't Care Whether It Was a Prompt or an Email</h2>
+
+      <p>The ABA's Standing Committee on Ethics and Professional Responsibility issued <strong>Formal Opinion 512, "Generative Artificial Intelligence Tools,"</strong> on July 29, 2024. It is still the main national reference for how the Model Rules apply to AI. We're relying on <a href="https://thebarexaminer.ncbex.org/article/fall-2024/generative-artificial-intelligence-tools/" target="_blank" rel="noopener">The Bar Examiner's summary by Wendy J. Muchman</a>, a member of that committee, for the opinion's wording. Four points matter for dots:</p>
+
+      <ul>
+        <li><strong>Confidentiality is broad.</strong> Rule 1.6 covers "all information relating to the representation of a client, regardless of its source." That includes the scheduling email, not just the privileged memo.</li>
+        <li><strong>Evaluate before you input.</strong> Before putting client information into an AI tool, lawyers must evaluate the risk that it will be disclosed to or accessed by people outside the firm. There's no single test; tools differ.</li>
+        <li><strong>Read the vendor's terms.</strong> The opinion tells lawyers to understand "the Terms of Use, privacy policy, and related contractual terms and policies" of the tool, or to rely on a colleague or expert who has, so they know who can access what goes in.</li>
+        <li><strong>Consent, and not the boilerplate kind.</strong> For "self-learning" tools, the opinion says "a client's informed consent is required prior to inputting information relating to the representation." It adds: "Boilerplate waivers will not suffice as informed consent."</li>
+      </ul>
+
+      <p>Email makes all of this harder for one reason: it's easy. A lawyer who would never paste a client file into a chat box will CC an assistant on a thread that already contains one. Every earlier message and every attachment goes with it. That's a disclosure decision made by reflex, which is exactly what Opinion 512 asks firms to replace with policy.</p>
+
+      <p>Opinion 512 also puts this on firm leadership. Per the same summary, "Managerial lawyers must establish clear policies regarding the law firm's permissible use of GAI." A dot that any associate can create and CC is a new use. Your policy should name it.</p>
+
+      <h2>Privilege Is the Bigger Unknown</h2>
+
+      <p>Confidentiality is about your duty. Privilege is about whether the communication stays protected in litigation, and here the law is unsettled.</p>
+
+      <p>An October 1, 2026 <a href="https://kjk.com/2026/10/01/when-chatgpt-joins-the-conversation-ai-access-to-your-text-messages-and-the-attorney-client-privilege/" target="_blank" rel="noopener">article from Ohio firm KJK</a> looked at a close cousin of Dotmail: OpenAI's Apple Messages plugin, released August 20, 2026, which lets ChatGPT on a Mac read, summarize and send text messages. The authors' concern: "The feature is convenient, but it also puts a third party in a position to read communications" between client and lawyer. They note that no Ohio court has decided whether giving an AI tool a privileged message counts as voluntarily revealing it, and they describe 2026 federal rulings that split. In <em>United States v. Heppner</em> (S.D.N.Y.), the court found no privilege or work-product protection for a client's documents created with a consumer AI tool. In <em>Warner v. Gilbarco</em> (E.D. Mich.) and <em>Morgan v. V2X</em> (D. Colo.), courts found no waiver. KJK's practical advice is to keep AI tools away from threads with counsel and, if any AI access is allowed, to use business-tier accounts whose terms bar training and restrict disclosure.</p>
+
+      <p>We're not going to tell you how your court will rule. Nobody can yet. The useful conclusion for a small firm is narrower. If the privilege question for AI is open, don't let the first test case be a thread an associate CC'd to save ten minutes.</p>
+
+      <div class="warning-box">
+        <strong>Don't lean on the training setting alone.</strong> OpenAI doesn't train on ChatGPT Business data by default. Legal software vendor <a href="https://www.cosmolex.com/blog/is-chatgpt-confidential-for-lawyers/" target="_blank" rel="noopener">CosmoLex's guide for lawyers</a> puts it this way: "ChatGPT Business, Enterprise, Edu, and API inputs and outputs are not used for training by default." That is a real reason to keep firm AI use in a Business workspace instead of personal accounts. But it answers what the vendor does with your data. It doesn't answer whether you were allowed to share it, or whether a court will treat the share as a waiver.
+      </div>
+
+      <h2>Where a Dot Earns Its Keep in a Small Firm</h2>
+
+      <p>Most of a small firm's inbox isn't client correspondence. For that mail, a dot with its own address is genuinely useful, because staff can hand it work without leaving Outlook or Gmail:</p>
+
+      <table style="width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:0.95rem;">
+        <thead>
+          <tr style="background:var(--yale-blue);color:#fff;">
+            <th style="padding:0.75rem;text-align:left;">Email task</th>
+            <th style="padding:0.75rem;text-align:left;">OK for a dot?</th>
+            <th style="padding:0.75rem;text-align:left;">Why</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Compare quotes for a case-management add-on, e-filing service or new copier</td><td style="padding:0.75rem;"><strong>Yes</strong></td><td style="padding:0.75rem;">Vendor pricing, no client information.</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Summarize bar journal articles, court rule changes and CLE announcements forwarded to it</td><td style="padding:0.75rem;"><strong>Yes</strong></td><td style="padding:0.75rem;">Public information. A lawyer checks the original rule before relying on it.</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Schedule CLE, staff interviews and internal meetings</td><td style="padding:0.75rem;"><strong>Yes, with care</strong></td><td style="padding:0.75rem;">No client information. Outside recipients will see the AI sign-off.</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Draft the firm newsletter or a generic intake-form reminder from your notes</td><td style="padding:0.75rem;"><strong>Yes</strong></td><td style="padding:0.75rem;">A template with no client details. A person sends it.</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Reply to a client about their matter, fee or deadline</td><td style="padding:0.75rem;"><strong>No</strong></td><td style="padding:0.75rem;">Information relating to the representation, and possibly privileged.</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">CC a dot on a thread with opposing counsel or a court clerk</td><td style="padding:0.75rem;"><strong>No</strong></td><td style="padding:0.75rem;">The dot gets the whole thread history and its attachments, and its replies carry an AI sign-off.</td></tr>
+          <tr><td style="padding:0.75rem;">Forward a prospective client's intake email for conflict screening</td><td style="padding:0.75rem;"><strong>No</strong></td><td style="padding:0.75rem;">Duties to prospective clients under Rule 1.18 apply too, and Opinion 512 names that rule.</td></tr>
+        </tbody>
+      </table>
+
+      <p>For the "No" rows there's still a safe way to get time back. In an ordinary chat in your firm workspace, draft a reusable template with placeholders such as [Client], [Matter] and [Deadline]. A person fills in the real details in your case-management system. You keep most of the time saving and nothing about the matter leaves your systems. For more no-client-data workflows, see <a href="/blog/chatgpt-for-solo-attorneys-intake-engagement-letters-conflict-checks-2026">ChatGPT for solo attorneys: intake, engagement letters and conflict checks</a>.</p>
+
+      <h2>A 20-Minute Setup Checklist for the Managing Partner</h2>
+
+      <ol>
+        <li><strong>Write the rule in one line.</strong> For example: "No client, prospective-client or opposing-counsel email goes to a dot without partner sign-off." Put it in your AI policy and read it out at the next staff meeting.</li>
+        <li><strong>Check your workspace settings.</strong> Look at who can create dots and whether dot email is on. Turn on only what the firm will actually use.</li>
+        <li><strong>Read OpenAI's Business terms once,</strong> or have your IT provider do it and write you a one-page summary. Opinion 512 expects someone at the firm to understand who can access what goes in.</li>
+        <li><strong>Decide your consent approach.</strong> If the firm will ever use AI on client matters, decide with counsel whether your tools need informed consent and what that disclosure says. A line buried in the engagement letter's boilerplate isn't enough under Opinion 512.</li>
+        <li><strong>Ask your email administrator</strong> whether outbound mail to the dot email domain can be flagged or held for review, so a slip is caught before it leaves.</li>
+        <li><strong>Check court rules too.</strong> If a dot ever helps draft a filing, the January 1, 2027 AI-disclosure rules may apply. See <a href="/blog/do-lawyers-have-to-disclose-ai-use-court-rules-january-2027">do lawyers have to disclose AI use to the court</a> and our guide to <a href="/blog/chatgpt-legal-research-hallucinated-citations-small-law-firm-2026">avoiding fake-citation sanctions</a>.</li>
+      </ol>
+
+      <h2>What a Small Firm Pays Through a Partner Link</h2>
+
+      <p>ChatGPT Business workspaces start at two seats, which suits a solo with a paralegal or a two-partner practice. Since November 2, 2026, <strong>OpenAI's partner promotion</strong> takes 20% off up to five ChatGPT Business Standard seats for 48 months. It is applied only through an OpenAI SMB Channel Partner's referral link, such as Sayfe.ai's, and isn't available when you buy direct at chatgpt.com. OpenAI's own example: four Standard seats at the $25 monthly list price come to $80 a month instead of $100. Sayfe.ai adds no markup.</p>
+
+      <table style="width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:0.95rem;">
+        <thead>
+          <tr style="background:var(--yale-blue);color:#fff;">
+            <th style="padding:0.75rem;text-align:left;">Firm size</th>
+            <th style="padding:0.75rem;text-align:left;">Seats discounted</th>
+            <th style="padding:0.75rem;text-align:left;">Saving on the monthly bill</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">Solo + paralegal (2 seats)</td><td style="padding:0.75rem;">2 of 2</td><td style="padding:0.75rem;"><strong>20%</strong></td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">2 lawyers + 1 assistant (3 seats)</td><td style="padding:0.75rem;">3 of 3</td><td style="padding:0.75rem;"><strong>20%</strong></td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">4 seats</td><td style="padding:0.75rem;">4 of 4</td><td style="padding:0.75rem;"><strong>20%</strong> (OpenAI's example: $80 instead of $100)</td></tr>
+          <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:0.75rem;">5 seats</td><td style="padding:0.75rem;">5 of 5</td><td style="padding:0.75rem;"><strong>20%</strong></td></tr>
+          <tr><td style="padding:0.75rem;">6 seats</td><td style="padding:0.75rem;">5 of 6 (6th at list)</td><td style="padding:0.75rem;"><strong>about 17%</strong></td></tr>
+        </tbody>
+      </table>
+
+      <p>These figures cover monthly Standard seats, which is what OpenAI's examples describe. Premium seats and annual billing aren't covered by those examples, so check the checkout screen before you pay. For the full breakdown, see <a href="/blog/chatgpt-business-20-percent-off-partner-promotion-2026">how OpenAI's 20% partner promotion works</a>, and for how Business compares on confidentiality, <a href="/blog/is-chatgpt-confidential-for-lawyers-chatgpt-business-2026">is ChatGPT confidential for lawyers</a>. Our <a href="/legal">legal industry page</a> has the firm-side use cases.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-section">
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can a lawyer CC a ChatGPT dot on client email?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Not without a firm decision first. Since December 2026, dots on ChatGPT Business can receive and send email, so CCing one shares the whole thread and its attachments with an AI tool. ABA Formal Opinion 512 asks lawyers to evaluate who can access client information before it goes into an AI tool, and for some tools to get informed consent first. Keep client, prospective-client and opposing-counsel email away from dots until your policy and consent approach cover it.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Does ChatGPT Business train on my firm's data?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Not by default. OpenAI doesn't use ChatGPT Business inputs and outputs for training by default, which is a good reason to keep firm AI use in a Business workspace instead of personal accounts. That setting is a vendor data-handling commitment, though. It doesn't decide whether sharing client information was permitted under Rule 1.6 or whether a court would treat it as a privilege waiver.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Does sending a privileged email to an AI assistant waive attorney-client privilege?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Courts haven't settled it. An October 2026 KJK article describes 2026 federal rulings that split: United States v. Heppner (S.D.N.Y.) found no privilege or work-product protection for a client's documents created with a consumer AI tool, while Warner v. Gilbarco (E.D. Mich.) and Morgan v. V2X (D. Colo.) found no waiver. Until the law settles, keep privileged threads away from AI assistants unless counsel has approved the setup.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Is a line in my engagement letter enough client consent for AI?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Not under ABA Formal Opinion 512. For self-learning AI tools it says a client's informed consent is required before inputting information relating to the representation, and that boilerplate waivers will not suffice. Informed consent means explaining why you use the tool, the specific risks and what kinds of information are involved. Check your state's own ethics opinions as well.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How much can a small law firm save on ChatGPT Business?</span>
+            <span class="faq-toggle">▼</span>
+          </div>
+          <div class="faq-answer">
+            <p>Through an OpenAI SMB Channel Partner's referral link, OpenAI's partner promotion takes 20% off up to five ChatGPT Business Standard seats for 48 months. OpenAI's own example: four Standard seats at the $25 monthly list price come to $80 a month instead of $100. A six-seat firm gets 20% off five seats and pays list for the sixth. The promotion isn't available when you buy direct at chatgpt.com.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-section">
+        <h3>20% off up to 5 seats for 48 months — partner-only offer</h3>
+        <p>Set up a governed ChatGPT Business workspace for your firm through Sayfe.ai. OpenAI's partner promotion is applied through our referral link, and onboarding, SSO setup and a one-page AI policy with your dot rules are included at no charge.</p>
+        <a href="/get-started" class="cta-button">Get Started Today</a>
+      </div>
+
+      <p style="margin-top: 3rem; text-align: center; font-size: 0.9rem; color: var(--text-gray);">
+        <strong>About Sayfe.ai:</strong> Sayfe.ai is an Authorized OpenAI Service Partner. We help small and medium-sized businesses, including law practices, implement and get value from ChatGPT Business. Sources for this article were read on December 20, 2026.
+      </p>
+    </div>
+  </article>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 Sayfe.ai. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/blog">Blog</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/contact">Contact</a>
+      </div>
+      <p style="margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.8;">Sayfe.ai is an Authorized OpenAI Service Partner.</p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Can a Law Firm CC a ChatGPT Dot on Client Email? Dotmail, Rule 1.6 and Privilege",
+  "description": "ChatGPT dots now have their own email addresses on Business. What a small law firm can safely send a dot, why client email stays out under ABA Opinion 512 and Rule 1.6, the open privilege question, and a 20-minute setup checklist.",
+  "image": "https://sayfeai.com/og-image-blog.png",
+  "datePublished": "2026-12-20T00:00:00Z",
+  "dateModified": "2026-12-20T00:00:00Z",
+  "author": {
+    "@type": "Organization",
+    "name": "Sayfe.ai",
+    "url": "https://sayfeai.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Sayfe.ai",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://sayfeai.com/logo.png"
+    }
+  },
+  "articleSection": "Legal",
+  "keywords": "chatgpt for law firms, is chatgpt confidential for lawyers, chatgpt dots email, aba formal opinion 512, attorney-client privilege ai",
+  "wordCount": "2377",
+  "timeRequired": "PT10M",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://sayfeai.com/blog/chatgpt-dots-dotmail-law-firm-client-email-confidentiality-privilege-2026"
+  },
+  "url": "https://sayfeai.com/blog/chatgpt-dots-dotmail-law-firm-client-email-confidentiality-privilege-2026"
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can a lawyer CC a ChatGPT dot on client email?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not without a firm decision first. Since December 2026, dots on ChatGPT Business can receive and send email, so CCing one shares the whole thread and its attachments with an AI tool. ABA Formal Opinion 512 asks lawyers to evaluate who can access client information before it goes into an AI tool, and for some tools to get informed consent first. Keep client, prospective-client and opposing-counsel email away from dots until your policy and consent approach cover it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does ChatGPT Business train on my firm's data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not by default. OpenAI doesn't use ChatGPT Business inputs and outputs for training by default, which is a good reason to keep firm AI use in a Business workspace instead of personal accounts. That setting is a vendor data-handling commitment, though. It doesn't decide whether sharing client information was permitted under Rule 1.6 or whether a court would treat it as a privilege waiver."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does sending a privileged email to an AI assistant waive attorney-client privilege?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Courts haven't settled it. An October 2026 KJK article describes 2026 federal rulings that split: United States v. Heppner (S.D.N.Y.) found no privilege or work-product protection for a client's documents created with a consumer AI tool, while Warner v. Gilbarco (E.D. Mich.) and Morgan v. V2X (D. Colo.) found no waiver. Until the law settles, keep privileged threads away from AI assistants unless counsel has approved the setup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a line in my engagement letter enough client consent for AI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not under ABA Formal Opinion 512. For self-learning AI tools it says a client's informed consent is required before inputting information relating to the representation, and that boilerplate waivers will not suffice. Informed consent means explaining why you use the tool, the specific risks and what kinds of information are involved. Check your state's own ethics opinions as well."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much can a small law firm save on ChatGPT Business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Through an OpenAI SMB Channel Partner's referral link, OpenAI's partner promotion takes 20% off up to five ChatGPT Business Standard seats for 48 months. OpenAI's own example: four Standard seats at the $25 monthly list price come to $80 a month instead of $100. A six-seat firm gets 20% off five seats and pays list for the sixth. The promotion isn't available when you buy direct at chatgpt.com."
+      }
+    }
+  ]
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://sayfeai.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://sayfeai.com/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Can a Law Firm CC a ChatGPT Dot on Client Email? Dotmail, Rule 1.6 and Privilege",
+      "item": "https://sayfeai.com/blog/chatgpt-dots-dotmail-law-firm-client-email-confidentiality-privilege-2026"
+    }
+  ]
+}
+  </script>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(question => {
+      question.addEventListener('click', function() {
+        const faqItem = this.parentElement;
+        faqItem.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
