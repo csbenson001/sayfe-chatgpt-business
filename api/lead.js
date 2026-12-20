@@ -54,7 +54,8 @@ module.exports = async function handler(req, res) {
   // 5. Turnstile (only enforced when configured).
   let turnstile = 'unconfigured';
   if (process.env.TURNSTILE_SECRET_KEY) {
-    turnstile = 'failed';
+    // No token at all = the check never ran (ad blocker, slow script): review tier, not reject.
+    turnstile = b.turnstile_token ? 'failed' : 'missing';
     if (b.turnstile_token) {
       try {
         const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', { method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -78,7 +79,7 @@ module.exports = async function handler(req, res) {
   if (country === 'US' || country === 'CA') score += 10; else if (country) { flags.non_us = true; score -= 15; }
   if (b.__domain_cap) { flags.domain_cap = b.__domain_cap; score -= 100; }
   if (!flags.referrer_fb) score += 10; else score -= 10;
-  if (turnstile === 'passed') score += 10; else if (turnstile === 'failed') score -= 40;
+  if (turnstile === 'passed') score += 10; else if (turnstile === 'failed') score -= 40; else if (turnstile === 'missing') score -= 15;
   let status = score < 0 ? 'rejected' : 'new';
 
   // 6b. Domain trust (MX, registration age, live homepage). Decides instant vs review.
