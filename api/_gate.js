@@ -68,12 +68,17 @@ async function claimCode(leadId, email, actor) {
   return JSON.parse(t)[0];
 }
 
-function codeEmail(first, codeUrl, doneUrl) {
+// Requests for more than five seats get a note about larger-team options (the promo covers five).
+function largeTeam(seats) { const n = parseInt(String(seats || '').replace(/[^0-9]/g, ' ').trim().split(' ')[0], 10); return Number.isFinite(n) && n > 5; }
+const LARGE_TEXT = "You mentioned a larger team. The promotion covers your first five seats; extra seats are list price. If you're planning a bigger rollout, we also help with larger teams: ChatGPT Enterprise, company-wide rollout and training, and custom AI agents connected to your own systems. Just reply to this email and we'll set up a quick call.";
+
+function codeEmail(first, codeUrl, doneUrl, seats) {
   const hi = first ? 'Hi ' + first + ',' : 'Hello,';
+  const big = largeTeam(seats);
   return {
     subject: 'Your ChatGPT Business setup link (20% off up to 5 seats) — Sayfe.ai',
-    text: `${hi}\n\nHere is your ChatGPT Business setup link with OpenAI's partner promotion applied:\n\n${codeUrl}\n\nHow it works: the link opens OpenAI's own checkout. Choose Standard seats on monthly billing; the first five are 20% off list for 48 months (4 seats = $80/month instead of $100). Seats beyond five are list price. The link works once, for one workspace, so please don't share it.\n\nWhen your workspace is set up, tell us here and we'll send your free onboarding kit (admin setup, SSO, your industry Starter Pack):\n${doneUrl}\n\nQuestions or a problem at checkout? Just reply to this email.\n\nSayfe.ai — OpenAI SMB Channel Partner`,
-    html: page('Your setup link', `<h1>${first ? 'Hi ' + esc(first) + ', here\'s your setup link' : 'Here\'s your setup link'}</h1><p>It opens OpenAI's own checkout with the partner promotion applied: <strong style="color:#fff">20% off up to five Standard seats for 48 months</strong> on monthly billing (4 seats = $80/month instead of $100). Seats beyond five are list price.</p><a class="btn" href="${esc(codeUrl)}">Set up ChatGPT Business</a><p style="margin-top:20px;font-size:.9rem">This link works once, for one workspace. Please don't share it.</p><p style="font-size:.9rem">Done? <a style="color:#7cc0ff" href="${esc(doneUrl)}">Tell us your workspace is set up</a> and we'll send your free onboarding kit.</p><p style="font-size:.85rem">Problem at checkout? Reply to this email. Sayfe.ai is an OpenAI SMB Channel Partner.</p>`),
+    text: `${hi}\n\nHere is your ChatGPT Business setup link with OpenAI's partner promotion applied:\n\n${codeUrl}\n\nHow it works: the link opens OpenAI's own checkout. Choose Standard seats on monthly billing; the first five are 20% off list for 48 months (4 seats = $80/month instead of $100). Seats beyond five are list price. The link works once, for one workspace, so please don't share it.\n\n${big ? LARGE_TEXT + '\n\n' : ''}When your workspace is set up, tell us here and we'll send your free onboarding kit (admin setup, SSO, your industry Starter Pack):\n${doneUrl}\n\nQuestions or a problem at checkout? Just reply to this email.\n\nSayfe.ai — OpenAI SMB Channel Partner`,
+    html: page('Your setup link', `<h1>${first ? 'Hi ' + esc(first) + ', here\'s your setup link' : 'Here\'s your setup link'}</h1><p>It opens OpenAI's own checkout with the partner promotion applied: <strong style="color:#fff">20% off up to five Standard seats for 48 months</strong> on monthly billing (4 seats = $80/month instead of $100). Seats beyond five are list price.</p><a class="btn" href="${esc(codeUrl)}">Set up ChatGPT Business</a><p style="margin-top:20px;font-size:.9rem">This link works once, for one workspace. Please don't share it.</p>${big ? '<p>' + esc(LARGE_TEXT) + '</p>' : ''}<p style="font-size:.9rem">Done? <a style="color:#7cc0ff" href="${esc(doneUrl)}">Tell us your workspace is set up</a> and we'll send your free onboarding kit.</p><p style="font-size:.85rem">Problem at checkout? Reply to this email. Sayfe.ai is an OpenAI SMB Channel Partner.</p>`),
   };
 }
 
@@ -84,7 +89,7 @@ async function issueAndEmail(lead, actor) {
   const doneUrl = `${SITE}/api/done?t=${lead.verify_token || ''}`;
   let emailed = false;
   try {
-    const m = codeEmail(first, code.code_url, doneUrl);
+    const m = codeEmail(first, code.code_url, doneUrl, lead.team_size);
     const mail = await sendEmail({ to: lead.email, ...m });
     emailed = true;
     await sbJson('code_events', { method: 'POST', headers: { 'Prefer': 'return=minimal' }, body: JSON.stringify({ code_id: code.code_id, lead_id: lead.id, event: 'emailed', actor: 'api', detail: { resend_id: mail.id } }) });
@@ -100,4 +105,4 @@ async function notifyOwner(subject, text) {
   try { await sendEmail({ to: process.env.NOTIFY_EMAIL || 'csbenson001@gmail.com', subject, text }); } catch (e) { console.error('notify owner', e.message); }
 }
 
-module.exports = { claimCode, codeEmail, issueAndEmail, notifyOwner, BROWSER_UA, sb, sbJson, sbCount, sendEmail, esc, adminOk, clientIp, domainOf, classifyDomain, page, SITE, WEBMAIL };
+module.exports = { largeTeam, claimCode, codeEmail, issueAndEmail, notifyOwner, BROWSER_UA, sb, sbJson, sbCount, sendEmail, esc, adminOk, clientIp, domainOf, classifyDomain, page, SITE, WEBMAIL };
