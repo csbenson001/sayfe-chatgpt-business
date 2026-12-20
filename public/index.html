@@ -1594,6 +1594,13 @@ footer {
   <span style="margin:0 8px;opacity:.6;">·</span>
   <a href="/compliance-assessment" style="color:white;text-decoration:underline;font-weight:700;white-space:nowrap;">Free 5-minute assessment →</a>
 </div>
+<script>
+  // Keep the fixed nav below the banner instead of under it.
+  (function () {
+    function place() { var b = document.getElementById('compliance-banner'), n = document.querySelector('nav'); if (b && n) n.style.top = b.offsetHeight + 'px'; }
+    document.addEventListener('DOMContentLoaded', place); window.addEventListener('resize', place);
+  })();
+</script>
 
 <!-- NAV -->
 <nav id="mainNav">
