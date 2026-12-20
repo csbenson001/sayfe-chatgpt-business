@@ -39,13 +39,16 @@ async function submitLead(leadData) {
       referrer: document.referrer || null,
       page_url: window.location.href,
       hp_url: hp ? hp.value : '',
-      turnstile_token: (window.__sayfeTurnstileToken || null)
+      turnstile_token: await turnstileToken()
     };
     const response = await fetch('/api/lead', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
     });
+    // Tokens are single-use: get a fresh one for any later submit.
+    window.__sayfeTurnstileToken = null;
+    try { if (window.turnstile && window.__sayfeTurnstileId != null) window.turnstile.reset(window.__sayfeTurnstileId); } catch (_) {}
     if (response.ok) {
       let body = {};
       try { body = await response.json(); } catch (_) {}
@@ -59,6 +62,13 @@ async function submitLead(leadData) {
     console.error('[Sayfe.ai] Network error:', err);
     return { success: false, error: 'Network error. Please try again.' };
   }
+}
+
+// Wait briefly for the invisible Turnstile token (fast submitters), then send whatever we have.
+async function turnstileToken() {
+  if (!window.SAYFE_TURNSTILE_SITE_KEY) return null;
+  for (let i = 0; i < 20 && !window.__sayfeTurnstileToken; i++) await new Promise(r => setTimeout(r, 200));
+  return window.__sayfeTurnstileToken || null;
 }
 
 // Honeypot: an off-screen field humans never see. Bots that fill every input reveal themselves.
@@ -76,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function () {
     s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; s.async = true;
     s.onload = function () {
       const d = document.createElement('div'); d.style.display = 'none'; document.body.appendChild(d);
-      window.turnstile.render(d, { sitekey: window.SAYFE_TURNSTILE_SITE_KEY, size: 'invisible', callback: function (t) { window.__sayfeTurnstileToken = t; } });
+      window.__sayfeTurnstileId = window.turnstile.render(d, { sitekey: window.SAYFE_TURNSTILE_SITE_KEY, size: 'invisible', 'refresh-expired': 'auto', callback: function (t) { window.__sayfeTurnstileToken = t; } });
     };
     document.head.appendChild(s);
   }
