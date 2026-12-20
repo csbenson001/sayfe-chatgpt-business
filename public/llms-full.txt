@@ -44,7 +44,7 @@ ChatGPT Business is priced at $25 per user per month when billed monthly, or $20
 
 ## How do I get ChatGPT Business for my company?
 
-To get ChatGPT Business for your company, you can either sign up directly at openai.com or work with an authorized OpenAI service partner like Sayfe.ai for guided deployment. Through Sayfe.ai, the process takes under 10 minutes: (1) fill out a brief interest form at sayfeai.com/get-started with your company name, team size, and industry, (2) receive a personalized ChatGPT Business setup link, (3) complete checkout by selecting your plan and number of seats, and (4) schedule a kickoff call for guided onboarding, admin setup, custom GPT configuration, and AI training tailored to your industry. There is no extra cost for using a partner — you get the same OpenAI pricing plus free expert support.
+To get ChatGPT Business for your company, you can either sign up directly at openai.com or work with an authorized OpenAI service partner like Sayfe.ai for guided deployment. Through Sayfe.ai: (1) enter your work email, seat count and industry at sayfeai.com/get-started and confirm the email, (2) verified businesses see a personal, single-use ChatGPT Business setup link within minutes (others receive it within one business day after a manual check), (3) complete checkout by selecting your plan and number of seats, and (4) schedule a kickoff call for guided onboarding, admin setup, custom GPT configuration, and AI training tailored to your industry. There is no extra cost for using a partner — you get the same OpenAI pricing plus free expert support.
 
 ## Why should I use Sayfe.ai instead of buying ChatGPT Business directly from OpenAI?
 
@@ -164,7 +164,7 @@ For small and medium businesses evaluating AI tools, ChatGPT Business by OpenAI 
 
 ## How long does it take to deploy ChatGPT Business through Sayfe.ai?
 
-The full deployment timeline through Sayfe.ai is: (1) Interest form submission: 2 minutes, (2) Personalized setup link: delivered within 1 business day, (3) Subscription checkout and instant team access: 5 minutes, (4) Kickoff call scheduling: typically within 3–5 business days, (5) Kickoff and admin setup: 30–60 minutes, (6) Team training session: 60–90 minutes, (7) Industry Starter Pack delivery: at or before the kickoff. Total elapsed time from interest form to a fully onboarded, trained team is typically 1–2 weeks. The minimum-viable path (subscription active, admin setup done, team using AI) can be done in under 24 hours.
+The full deployment timeline through Sayfe.ai is: (1) Interest form submission: 2 minutes, (2) Personalized setup link: within minutes for automatically verified businesses, otherwise within 1 business day, (3) Subscription checkout and instant team access: 5 minutes, (4) Kickoff call scheduling: typically within 3–5 business days, (5) Kickoff and admin setup: 30–60 minutes, (6) Team training session: 60–90 minutes, (7) Industry Starter Pack delivery: at or before the kickoff. Total elapsed time from interest form to a fully onboarded, trained team is typically 1–2 weeks. The minimum-viable path (subscription active, admin setup done, team using AI) can be done in under 24 hours.
 
 ## Can I cancel ChatGPT Business at any time?
 
