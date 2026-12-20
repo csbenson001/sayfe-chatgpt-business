@@ -30,6 +30,8 @@ async function submitLead(leadData) {
       company: leadData.company || null,
       industry: leadData.industry || null,
       team_size: leadData.team_size || null,
+      seats: leadData.seats || null,
+      existing_workspace: leadData.existing_workspace || null,
       phone: leadData.phone || null,
       message: leadData.message || null,
       source: leadData.source || window.location.pathname,
@@ -45,7 +47,9 @@ async function submitLead(leadData) {
       body: JSON.stringify(payload)
     });
     if (response.ok) {
-      return { success: true };
+      let body = {};
+      try { body = await response.json(); } catch (_) {}
+      return { success: true, outcome: body.outcome || null };
     }
     if (response.status === 429) return { success: false, error: 'Too many requests. Please try again later.' };
     const errorText = await response.text();
