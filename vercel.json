@@ -434,5 +434,16 @@
       "path": "/api/followup",
       "schedule": "0 15 * * *"
     }
-  ]
+  ],
+  "functions": {
+    "api/funnel.js": {
+      "maxDuration": 60
+    },
+    "api/lead.js": {
+      "maxDuration": 20
+    },
+    "api/followup.js": {
+      "maxDuration": 60
+    }
+  }
 }

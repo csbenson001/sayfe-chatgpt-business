@@ -30,60 +30,13 @@ module.exports = async function handler(req, res) {
   const ATTRIBUTION_URL = process.env.CHATGPT_ATTRIBUTION_URL;
 
   // If the env var is missing or explicitly set to "disabled", show a fallback
+  // Disabled (the normal state since single-use codes): send people straight to the request form,
+  // no intermediate page. Nav "Get Started" links across the site land here.
   if (!ATTRIBUTION_URL || ATTRIBUTION_URL === 'disabled') {
-    console.warn('CHATGPT_ATTRIBUTION_URL not configured or disabled');
-    return res.status(200).send(`
-      <!DOCTYPE html>
-      <html lang="en">
-      <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>ChatGPT Business — Sayfe.ai</title>
-        <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-        <style>
-          * { margin: 0; padding: 0; box-sizing: border-box; }
-          body {
-            font-family: 'Figtree', system-ui, sans-serif;
-            background: #0a2240;
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            padding: 24px;
-            text-align: center;
-          }
-          .card {
-            max-width: 480px;
-            background: rgba(255,255,255,0.06);
-            border: 1px solid rgba(255,255,255,0.12);
-            border-radius: 20px;
-            padding: 48px 36px;
-          }
-          h1 { font-size: 1.6rem; margin-bottom: 12px; font-weight: 700; }
-          p { color: rgba(255,255,255,0.6); line-height: 1.7; margin-bottom: 24px; }
-          a {
-            display: inline-block;
-            background: #2d8cf0;
-            color: white;
-            padding: 14px 32px;
-            border-radius: 100px;
-            text-decoration: none;
-            font-weight: 600;
-            transition: background 0.2s;
-          }
-          a:hover { background: #1a7ae0; }
-        </style>
-      </head>
-      <body>
-        <div class="card">
-          <h1>Get your 20%-off setup link</h1>
-          <p>OpenAI's partner promotion, 20% off up to five ChatGPT Business Standard seats for 48 months, is issued as a personal, single-use setup link. Request yours below: confirm your email, we review it within one business day, and your link arrives by email. Creating a workspace direct at chatgpt.com means paying full price.</p>
-          <a href="https://sayfeai.com/get-started">Request my setup link</a>
-        </div>
-      </body>
-      </html>
-    `);
+    const src = String((req.query && req.query.source) || 'nav').replace(/[^a-z0-9-]/gi, '').slice(0, 40);
+    res.setHeader('Location', `/get-started?src=${encodeURIComponent(src)}`);
+    res.setHeader('Cache-Control', 'no-store');
+    return res.status(302).end();
   }
 
   // Log the referral click for analytics
