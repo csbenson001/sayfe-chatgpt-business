@@ -55,3 +55,7 @@ There was no Dec 25 run (no report or commit for 2026-12-25).
   - Copilot "$30/user/month, M365-integrated" now notes standalone availability since December 2026.
   - Added a dated "Updated (2026-12-26)" note. Sitemap lastmod is 2026-12-26.
 - **Live URL:** https://sayfeai.com/faq
+
+## Publish status
+- Commit `9190177` pushed to main. Verified live (all HTTP 200): the post shows its H1, /blog shows the new card, /faq shows the 2026-12-26 update note.
+- IndexNow: HTTP 200 for the new post, /faq, /blog and /sitemap.xml.
