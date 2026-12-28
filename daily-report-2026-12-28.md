@@ -48,3 +48,7 @@ Baseline before editing: `public/blog/index.html` 203,885 bytes, 110 `blog-card`
 - **Was wrong:** CTA and About said "same OpenAI pricing"; "authorized OpenAI SMB Channel Partner" (3 places); no FTC disclosure; broken `/industries/financial-services` link (404).
 - **Corrected:** added disclosure and an "Updated (2026-12-28)" box (partner promotion); CTA carries the headline offer; About keeps "no markup" without the same-price claim; partner wording now Authorized OpenAI Service Partner; link changed to `/finance`. Slug and datePublished unchanged; dateModified, modified_time and sitemap lastmod 2026-12-28. Left as published: the unsourced "43% of cyberattacks" stat (not re-checked).
 - **Live URL:** https://sayfeai.com/blog/openai-daybreak-small-business-cybersecurity-2026
+
+## Publish status
+- Commit 72c8d57 pushed to main. Verified live (HTTP 200, H1 renders, new card on /blog; Daybreak update box live).
+- IndexNow: HTTP 200 for the new post, the refreshed post, /blog and /sitemap.xml.
