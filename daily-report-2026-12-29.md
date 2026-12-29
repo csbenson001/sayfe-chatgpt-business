@@ -44,4 +44,6 @@
 - **Live URL:** https://sayfeai.com/blog/openai-partner-network-150-million-smb-ai-implementation-2026
 
 ## Publish status
-(see commit / verification notes below)
+- Commit 7fc74e5 pushed to main. Gate passed (one documented exception: the banned word "certified" appears only in OpenAI's own consultant-goal wording in the refreshed post and its pre-existing index card).
+- Verified live: new post 200 with H1; refreshed post 200 with the Updated (2026-12-29) box; /blog 200 with the new card (first fetch hit Vercel's security checkpoint, 403; retry 200).
+- IndexNow: HTTP 200 for the new post, the refreshed post, /blog and /sitemap.xml.
