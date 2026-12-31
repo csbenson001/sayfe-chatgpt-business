@@ -81,6 +81,16 @@
       "source": "/industries/energy",
       "destination": "/energy",
       "permanent": true
+    },
+    {
+      "source": "/openai-partnership",
+      "destination": "/openai-smb-partner",
+      "permanent": true
+    },
+    {
+      "source": "/openai-partner",
+      "destination": "/openai-smb-partner",
+      "permanent": true
     }
   ],
   "rewrites": [
