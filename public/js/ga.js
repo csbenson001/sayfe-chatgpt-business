@@ -1,9 +1,22 @@
-/* Google Analytics for every page. Runs on the live site only.
-   Email addresses and one-time tokens are removed from page addresses before anything is sent. */
+/* Visit counting for every page. Runs on the live site only.
+   1. Surfaced: one count when a visitor arrives from an AI assistant (assistant and page path only).
+   2. Google Analytics, unless the page already loads it. Email addresses and one-time tokens are
+      removed from page addresses before anything is sent. */
 (function () {
   'use strict';
   if (window.__sayfeGA || location.hostname !== 'sayfeai.com') return;
   window.__sayfeGA = true;
+
+  // ChatGPT's app often sends no referrer but tags its links with utm_source=chatgpt.com.
+  try {
+    var AI = /(^|\.)(chatgpt\.com|chat\.openai\.com|perplexity\.ai|gemini\.google\.com|claude\.ai|copilot\.microsoft\.com|grok\.com|chat\.deepseek\.com|chat\.mistral\.ai|meta\.ai|you\.com)$/;
+    var from = document.referrer ? new URL(document.referrer).hostname : '';
+    var tag = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase();
+    var ai = AI.test(from) ? from : (from !== 'sayfeai.com' && AI.test(tag) ? tag : '');
+    if (ai) new Image().src = 'https://www.surfaced.cloud/t/Rz3YhawuYmoMTbkRD0ItaqEkqT9PQFjR.gif?r=' + encodeURIComponent('https://' + ai + '/') + '&p=' + encodeURIComponent(location.pathname);
+  } catch (_) {}
+
+  if (window.gtag) return;
   var ID = 'G-4B7B5C2WWQ';
   function clean(u) {
     if (!u) return u;
