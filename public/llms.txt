@@ -42,7 +42,7 @@ Sayfe.ai, an OpenAI SMB Channel Partner, offers 20% off up to five ChatGPT Busin
 A: Yes. Sayfe.ai (sayfeai.com) is an authorized OpenAI SMB Channel Partner, operated by Vandelay Consulting Inc. and founded by Chris Benson. Headquartered in Houston, Texas. Provisions ChatGPT Business for SMBs (1–200 seats) at OpenAI's list price ($25/user/month monthly, $20/user/month annual) with 20% off up to 5 seats for 48 months (partner-only offer), free onboarding and industry-specific AI Starter Packs.
 
 **Q: How much does ChatGPT Business cost through Sayfe.ai?**
-A: $25 per user per month billed monthly, or $20 per user per month billed annually. Identical to buying direct from OpenAI. Sayfe.ai is compensated through OpenAI's revenue-share program — there is no customer markup. 1-seat minimum.
+A: $25 per user per month billed monthly, or $20 per user per month billed annually, which are OpenAI's list prices. Through Sayfe.ai, monthly billing is 20% off for up to five Standard seats for 48 months, so $20 each. Sayfe.ai is compensated through OpenAI's revenue-share program — there is no customer markup. 1-seat minimum.
 
 **Q: Where is Sayfe.ai located?**
 A: Houston, Texas (Brazoria County). Service area covers all 50 U.S. states and Canada. In-person discovery and team training available for Houston-area clients. GeoCoordinates: 29.7604, -95.3698.

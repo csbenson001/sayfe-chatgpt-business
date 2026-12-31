@@ -118,7 +118,7 @@
      "name": "How many seats do I need?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "OpenAI lets a new ChatGPT Business workspace start with 1 paid seat and grow to 200. The promotion takes 20% off your first five Standard seats. Seats after the fifth are list price."
+      "text": "OpenAI lets a new ChatGPT Business workspace start with 1 paid seat and grow to 200. The promotion takes 20% off your first five Standard seats, which are OpenAI's regular seats. Seats after the fifth are list price."
      }
     },
     {
@@ -226,7 +226,7 @@ h1 { font-size:clamp(2.3rem,4.6vw,3.5rem); font-weight:800; letter-spacing:-.03e
 .under { margin-top:14px; font-size:.92rem; color:var(--on-deep); }
 .calc { background:var(--white); color:var(--ink); border-radius:var(--r); padding:28px; box-shadow:var(--shadow-lg); }
 .calc h2 { font-size:1.1rem; font-weight:700; margin:0 0 14px; }
-.seats { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-bottom:20px; }
+.seats { display:grid; grid-template-columns:repeat(6,1fr); gap:8px; margin-bottom:20px; }
 .seats button { font:inherit; font-weight:700; min-height:46px; border:1px solid var(--border); border-radius:10px; background:var(--white); color:var(--ink); cursor:pointer; }
 .seats button[aria-pressed=true] { background:var(--yale); border-color:var(--yale); color:var(--white); }
 .line { display:flex; justify-content:space-between; gap:16px; padding:7px 0; color:var(--slate); font-variant-numeric:tabular-nums; }
@@ -270,15 +270,17 @@ details p { padding:0 0 20px; }
 .end .btn:hover { background:var(--yale-light); }
 footer { padding:36px 0; font-size:.9rem; color:var(--slate); }
 footer p { max-width:90ch; }
-footer .fl { display:flex; flex-wrap:wrap; gap:8px 22px; margin-bottom:16px; }
+footer .fl { display:flex; flex-wrap:wrap; gap:4px 24px; margin-bottom:16px; }
 footer a { color:var(--yale); }
+footer .fl a { padding:10px 0; }
 @media (max-width:860px) {
  .wrap { padding:0 20px; }
  .hero { padding:6.5rem 0 3.5rem; }
  .hero .wrap { grid-template-columns:1fr; gap:36px; }
  .calc { padding:22px 18px; }
  .nav-inner { padding:0 16px; }
- table.cost { min-width:0; }
+ table.cost, table.cmp { min-width:0; }
+ table.cmp th, table.cmp td { padding:12px 6px; font-size:.94rem; }
  table.cost th, table.cost td { padding:12px 6px; }
  table.cost tbody th { white-space:nowrap; }
  .opt { display:none; }
@@ -321,12 +323,12 @@ footer a { color:var(--yale); }
   <h1>20% off ChatGPT Business for 48 months</h1>
   <p class="lead"><strong>Sayfe.ai is an OpenAI SMB Channel Partner.</strong> Sign up through us and your first five ChatGPT Business seats cost $20 a month each instead of $25. You pay OpenAI directly, and our setup help is free.</p>
   <a class="btn" href="/get-started?src=offer">Get my setup link</a>
-  <p class="under">Work email needed. No card on our site.</p>
+  <p class="under">Company email needed (not Gmail, Outlook or iCloud). No card on our site.</p>
  </div>
  <div class="calc" aria-labelledby="calcT">
   <h2 id="calcT">How many people on your team?</h2>
   <div class="seats" role="group" aria-label="Team size">
-   <button type="button" data-n="2" aria-pressed="false">2</button><button type="button" data-n="3" aria-pressed="false">3</button><button type="button" data-n="5" aria-pressed="true">5</button><button type="button" data-n="10" aria-pressed="false">10</button><button type="button" data-n="25" aria-pressed="false">25</button>
+   <button type="button" data-n="2" aria-pressed="false">2</button><button type="button" data-n="3" aria-pressed="false">3</button><button type="button" data-n="4" aria-pressed="false">4</button><button type="button" data-n="5" aria-pressed="true">5</button><button type="button" data-n="10" aria-pressed="false">10</button><button type="button" data-n="25" aria-pressed="false">25</button>
   </div>
   <div aria-live="polite">
    <div class="line"><span id="cSeats">5 seats at $25</span><span id="cList">$125</span></div>
@@ -359,6 +361,7 @@ footer a { color:var(--yale); }
   <tbody>
    <tr><th scope="row">2 people</th><td class=best>$40</td><td>$50</td><td>$40</td><td class="opt">$480</td></tr>
    <tr><th scope="row">3 people</th><td class=best>$60</td><td>$75</td><td>$60</td><td class="opt">$720</td></tr>
+   <tr><th scope="row">4 people</th><td class=best>$80</td><td>$100</td><td>$80</td><td class="opt">$960</td></tr>
    <tr><th scope="row">5 people</th><td class=best>$100</td><td>$125</td><td>$100</td><td class="opt">$1,200</td></tr>
    <tr><th scope="row">10 people</th><td>$225</td><td>$250</td><td class=best>$200</td><td class="opt">$1,200</td></tr>
    <tr><th scope="row">25 people</th><td>$600</td><td>$625</td><td class=best>$500</td><td class="opt">$1,200</td></tr>
@@ -372,14 +375,14 @@ footer a { color:var(--yale); }
  <ol class="steps">
   <li><strong>Tell us your work email</strong>Add your team size and confirm the email we send you.</li>
   <li><strong>Get your setup link</strong>Often within minutes. If we need to check your business by hand, allow one business day.</li>
-  <li><strong>Check the price and pay OpenAI</strong>Choose Standard seats and monthly billing. Five seats should show $100, not $125. If they don't, stop and email us.</li>
+  <li><strong>Check the price and pay OpenAI</strong>Choose Standard seats and monthly billing. Five seats should show $100, not $125. If they don't, stop and reply to the email your link came in.</li>
  </ol>
 </div></section>
 
 <section class="s alt"><div class="wrap">
  <h2>Buying direct or through Sayfe.ai</h2>
  <p>It's the same ChatGPT Business from OpenAI either way. The difference is the price of your first five seats and who helps you set it up.</p>
- <div class="scroll"><table>
+ <div class="scroll"><table class="cmp">
   <thead><tr><th scope="col"></th><th scope="col">Direct from OpenAI</th><th scope="col">Through Sayfe.ai</th></tr></thead>
   <tbody>
    <tr><th scope="row">First five seats, monthly billing</th><td>$25 each</td><td class="best">$20 each for 48 months</td></tr>
