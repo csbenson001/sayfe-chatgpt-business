@@ -845,6 +845,7 @@
       }
     }
   </style>
+<script src="/js/ga.js" defer></script>
 </head>
 <body>
   <!-- Navigation -->
@@ -1084,7 +1085,11 @@
     // Prefill email from the homepage
     (function () {
       const q = new URLSearchParams(window.location.search);
-      if (q.get('email')) document.getElementById('email').value = q.get('email');
+      if (!q.get('email')) return;
+      document.getElementById('email').value = q.get('email');
+      // Keep the address out of the page URL so it never reaches analytics or the next page's referrer.
+      q.delete('email');
+      history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
     })();
 
     const WEBMAIL = /@(gmail|googlemail|yahoo|ymail|hotmail|outlook|live|msn|aol|icloud|me|proton|protonmail|gmx|mail|zoho|qq|163|126|yandex)\./i;

@@ -71,7 +71,9 @@ module.exports = async function handler(req, res) {
       if (req.method === 'GET' && !(lead.flags && lead.flags.review_notified)) {
         await G.sbJson(`leads?id=eq.${lead.id}`, { method: 'PATCH', headers: { 'Prefer': 'return=minimal' }, body: JSON.stringify({ flags: { ...(lead.flags || {}), review_notified: true, final_reasons: decision.reasons } }) }).catch(() => {});
         // Email the owner only for near-misses (likely real business held by a guardrail). Everything else waits in GET /api/issue.
-        const NEAR_MISS = new Set(['age_unknown', 'no_mx', 'company_not_on_site', 'domain_already_has_code', 'daily_auto_cap_reached', 'auto_issue_off', 'trust_check_error']);
+        const NEAR_MISS = new Set(['homepage_blocked', 'age_unknown', 'no_mx', 'company_not_on_site', 'domain_already_has_code', 'daily_auto_cap_reached', 'auto_issue_off', 'trust_check_error']);
+        // A missing bot check alone is not worth an email, but alongside a blocked site on a long-established domain it is.
+        if (decision.reasons.includes('homepage_blocked')) NEAR_MISS.add('bot_check_missing');
         if (lead.status === 'verified' && (decision.reasons || []).length && decision.reasons.every(r => NEAR_MISS.has(r))) {
           await G.notifyOwner(`Review: ${lead.email} (${(decision.reasons || []).join(', ')})`,
             `${lead.email} | ${lead.company || ''} | seats ${lead.team_size || '?'} | ${lead.country || ''}\nReasons: ${(decision.reasons || []).join(', ')}\nTrust: ${JSON.stringify((lead.flags || {}).trust || {})}\n\nApprove: POST /api/issue {"lead_id":"${lead.id}"} with your admin token.`);

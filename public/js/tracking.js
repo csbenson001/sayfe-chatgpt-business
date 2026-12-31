@@ -489,10 +489,12 @@
       captureUTMParams();
 
       // Initialize all tracking services
-      initGA4();
-      initMetaPixel();
-      initLinkedInTag();
-      initGoogleAdsConversion();
+      // Google Analytics itself comes from /js/ga.js. These stay off until a real ID replaces the X's above.
+      const ready = (id) => !/X{4,}/.test(id);
+      if (ready(CONFIG.GA4_MEASUREMENT_ID)) initGA4();
+      if (ready(CONFIG.META_PIXEL_ID)) initMetaPixel();
+      if (ready(CONFIG.LINKEDIN_PARTNER_ID)) initLinkedInTag();
+      if (ready(CONFIG.GOOGLE_ADS_CONVERSION_ID)) initGoogleAdsConversion();
 
       // Expose public API
       window.SayfeTracking = SayfeTracking;

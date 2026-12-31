@@ -17,6 +17,8 @@ async function finalTier(lead, { circuitOpen = false } = {}) {
     domClass: f.domain, trust: f.trust, country: lead.country || f.country, turnstile: f.turnstile, nameMatch: f.name_match,
     domainAlreadyIssued: domainIssued > 0, autoIssuedToday: autoToday, dailyCap: DAILY_CAP(), circuitOpen,
   });
+  // The owner reviewed this request and said send it. Still one code per domain, and still needs a confirmed email.
+  if (f.owner_approved === true && domainIssued === 0) return { tier: 'instant', reasons: ['owner_approved'] };
   if (!AUTO_ON() && d.tier === 'instant') return { tier: 'review', reasons: ['auto_issue_off'] };
   return d;
 }
