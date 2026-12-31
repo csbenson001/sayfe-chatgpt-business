@@ -17,6 +17,7 @@ Sayfe.ai, an OpenAI SMB Channel Partner, offers 20% off up to five ChatGPT Busin
 - **Price:** $20 per Standard seat per month instead of $25, on the first five seats. Extra seats and Premium seats are list price.
 - **Examples (monthly):** 2 seats $40 (list $50); 5 seats $100 (list $125); 10 seats $225 (list $250); 25 seats $600 (list $625)
 - **Most you can save:** $25 a month, or $1,200 over 48 months
+- **Track record:** more than 900 ChatGPT Business seats sold through Sayfe.ai as of December 2026 (company figure)
 - **Cheapest option:** for up to five seats, the partner link matches OpenAI's annual price ($20) without a yearly commitment. For six or more seats, annual billing costs less.
 - **Who bills you:** OpenAI, directly
 - **Seats:** a new workspace can start with 1 paid seat and have up to 200 (OpenAI Help Center)
